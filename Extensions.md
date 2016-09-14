@@ -46,13 +46,13 @@ When using js directly, such errors will only be caught when starting NMM2 with 
 Your entry point to the API is always the context object passed into the init function. You can always get the most up-to-date declaration of that object by looking at the IExtensionContext interface found in _src/types/Extension.ts_. There you will also find further associated interfaces.
 
 Currently the Context object exposes these attributes:
-* registerSettings(title: string, element: React.ComponentClass<any>) - Adds a tab/page to the Settings dialog. _title_ will be used as the button or tab label, element is the widget contained in the page and you have full control over it.
-* registerIcon(group: string, icon: string, title: string, action: () => void) - Adds an icon to one of the icon bars in the application. _group_ decides which bar is used (see below). Please note that if this is not valid, your icon will just not show. _icon_ is an identifier for the icon to use. Currently only fontawesome icons (http://fontawesome.io/cheatsheet/) are valid (without _fa-_ prefix). _title_ is the title of the icon and may be displayed as part of the icon or as a tooltip. _action_ is called when trhe icon is clicked. It will be called without parameters and a return value is ignored.
-* registerReducer(path: string[], Function) - Adds a reduce function to the data store. This is further explained below.
+* _registerSettings(title: string, element: React.ComponentClass<any>)_ - Adds a tab/page to the Settings dialog. _title_ will be used as the button or tab label, element is the widget contained in the page and you have full control over it.
+* _registerIcon(group: string, icon: string, title: string, action: () => void)_ - Adds an icon to one of the icon bars in the application. _group_ decides which bar is used (see below). Please note that if this is not valid, your icon will just not show. _icon_ is an identifier for the icon to use. Currently only fontawesome icons (http://fontawesome.io/cheatsheet/) are valid (without _fa-_ prefix). _title_ is the title of the icon and may be displayed as part of the icon or as a tooltip. _action_ is called when trhe icon is clicked. It will be called without parameters and a return value is ignored.
+* _registerReducer(path: string[], Function)_ - Adds a reduce function to the data store. This is further explained below.
 
 Icon Bars:
-* application-icons: icons to start either an external or internal tool.
-* help-icons: icons intended to provide in-application help to the user (tutorials, documentation, ...)
+* _application-icons_: icons to start either an external or internal tool.
+* _help-icons_: icons intended to provide in-application help to the user (tutorials, documentation, ...)
 
 # Reduce functions
 
