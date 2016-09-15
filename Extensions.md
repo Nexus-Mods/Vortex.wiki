@@ -48,7 +48,8 @@ Your entry point to the API is always the context object passed into the init fu
 Currently the Context object exposes these attributes:
 * _registerSettings(title: string, element: React.ComponentClass<any>)_ - Adds a tab/page to the Settings dialog. _title_ will be used as the button or tab label, element is the widget contained in the page and you have full control over it.
 * _registerIcon(group: string, icon: string, title: string, action: () => void)_ - Adds an icon to one of the icon bars in the application. _group_ decides which bar is used (see below). Please note that if this is not valid, your icon will just not show. _icon_ is an identifier for the icon to use. Currently only fontawesome icons (http://fontawesome.io/cheatsheet/) are valid (without _fa-_ prefix). _title_ is the title of the icon and may be displayed as part of the icon or as a tooltip. _action_ is called when trhe icon is clicked. It will be called without parameters and a return value is ignored.
-* _registerReducer(path: string[], Function)_ - Adds a reduce function to the data store. This is further explained below.
+* _registerReducer(path: string[], reducer: Function)_ - Adds a reduce function to the data store. This is further explained below.
+* _once(callback: (state: Object) => void)_ - Adds a callback that will be called once upon startup, immediately after the application state has been restored from disc. The callback receives the full state in the first parameter.
 
 Icon Bars:
 * _application-icons_: icons to start either an external or internal tool.
@@ -57,7 +58,7 @@ Icon Bars:
 # Reduce functions
 
 NMM2 uses a single, big, nested object to store all its application state. Parts of it are automatically persisted and restored when the application is started, others are volatile and only valid within one session.
-This whole state can be read by any extension and if the extension is written right it will automatically react to all changes to the state (explaining how this works goes beyond the scope of this document but google _react_ and _redux_, those are the technologies we use).
+This whole state can be read by any extension and if the extension is written right it will automatically react to all changes to the state (explaining how this works goes beyond the scope of this document but google _react_ and _redux_, those are the technologies we use. Check out existing extensions to see how the state can be accessed).
 For this to work you can't and absolutely *must not* change the state directly. Instead you dispatch actions that describe the change that should happen. A reducer is the counterpart to an action: it asynchronously receives the action and then updates the store in such a way that all interested components are updated.
 You can dispatch any action defined in NMM2 without worrying about how the reducer works, but if you want to store your own data in the store you have to declare actions and reducers yourself.
 You don't have to register the actions with NMM2, your extension is the only place where they get called, but the reducers are "integrated" into the store at setup so the core application needs to know about them.
