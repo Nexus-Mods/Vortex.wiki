@@ -67,3 +67,10 @@ You don't have to register the actions with NMM2, your extension is the only pla
 
 NMM2 contains what we call "static" extensions. These are bundled with the application, integrated into the release cycle and can't be disabled but they use the same API as an extension (init-function) so you can use them as examples for writing "real" extensions.
 See _NMM2/src/extensions_.
+
+# Complex Extensions
+
+When you write your extension you should have an eye on NMM2s dependencies in _app/package.json_. These are packages that NMM2 will be bundled with so you can use them without any problems And you should try, as far as possible, to limit yourself to these packages.
+You may however end up in the situation that these packages are just not enough. The extension mechanism in NMM2 doesn't allow you to introduce new node_modules so what you have to do is to _bundle_ your extension. You will use a tool like webpack or browserify that are built to bundle up an application and all its dependencies into a single javascript file.
+In this process you can leave out dependencies shipping with NMM2 (everything in _app/package.json_ as well as node/electron modules).
+We will provide a minimal sample extension set up to bundle using webpack.
