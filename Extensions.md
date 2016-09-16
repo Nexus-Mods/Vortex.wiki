@@ -11,7 +11,7 @@ Every Extension has to be shipped as a directory containing a index.js file that
 
 **Note** Please be aware that the init function may be called multiple times with different contexts. The order or count of calls as well as the context are implementation details that may change at any time. Therefore the init function should be stateless, always acting the same way, independent of how often it was called or with what context. You must also not hold onto the context object, it may be a temporary object build for a specific phase of initialization.
 
-# Example
+## Example
 
 This is the simplest hello world example:
 
