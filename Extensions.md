@@ -9,7 +9,8 @@ Since extensions have their own release cycle own can be forked and extended sep
 
 Every Extension has to be shipped as a directory containing a index.js file that exports a single function as the default export, we will call this _init_ function. This function will receive a _context_ object as the sole parameter containing a set of attributes and functions that the plugin can then use to register itself for various contribution points.
 
-**Note** Please be aware that the init function may be called multiple times with different contexts. The order or count of calls as well as the context are implementation details that may change at any time. Therefore the init function should be stateless, always acting the same way, independent of how often it was called or with what context. You must also not hold onto the context object, it may be a temporary object build for a specific phase of initialization.
+**Note** Please be aware that the init function may be called multiple times with different contexts. The order or count of calls are implementation details that may change at any time. Therefore the init function should be stateless, always acting the same way, independent of how often it was called or with what context. You must also not hold onto the context object, it may be a temporary object built for a specific phase of initialization.
+You can however rely on all functions in the context object to be callable with the expected signature. They may however be dummies (no-ops) in some calls.
 
 ## Example
 
@@ -54,6 +55,19 @@ Currently the Context object exposes these attributes:
 Icon Bars:
 * _application-icons_: icons to start either an external or internal tool.
 * _help-icons_: icons intended to provide in-application help to the user (tutorials, documentation, ...)
+
+# Libraries
+
+your extension can use any external library you want, as long as you have a build process that transpiles the whole extension into one js file.
+You should however try to use the same libraries as NMM2 as far as possible to minimize file size, memory overhead and to avoid inconsistent behaviour.
+
+Here is an incomplete list of libraries you can rely on to exist:
+* all bundled Node.JS libraries: https://nodejs.org/api/
+* all electron libraries: https://github.com/electron/electron/tree/master/docs/api - Do note however that all extension code will be run in a renderer process so for electron apis like _app_ you have to use the _remote_ object.
+* react-bootstrap: https://react-bootstrap.github.io/components.html
+* bluebird: http://bluebirdjs.com/docs/api-reference.html
+
+For the full list, please consult app/package.json in the NMM2 repository.
 
 # Reduce functions
 
