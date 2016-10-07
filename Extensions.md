@@ -9,8 +9,10 @@ Since extensions have their own release cycle own can be forked and extended sep
 
 Every Extension has to be shipped as a directory containing a index.js file that exports a single function as the default export, we will call this _init_ function. This function will receive a _context_ object as the sole parameter containing a set of attributes and functions that the plugin can then use to register itself for various contribution points.
 
-**Note** Please be aware that the init function may be called multiple times with different contexts. The order or count of calls are implementation details that may change at any time. Therefore the init function should be stateless, always acting the same way, independent of how often it was called or with what context. You must also not hold onto the context object, it may be a temporary object built for a specific phase of initialization.
+**Note** Please be aware that the init function will be called multiple times with different contexts, as the actual initialization of extensions happens in multiple phases.
+The order or count of calls are implementation details that may change at any time. Therefore the init function should be stateless, always acting the same way, independent of how often it was called or with what context. You must also not hold onto the context object, it may be a temporary object built for a specific phase of initialization.
 You can however rely on all functions in the context object to be callable with the expected signature. They may however be dummies (no-ops) in some calls.
+If you need to run stateful code during initialization use the _once_-function provided by the context.
 
 ## Example
 
@@ -35,8 +37,8 @@ While this work fine and is easy to understand, you will find that official exte
     export default init;
 
 So this isn't a lot different in this simple example. Main differences are:
-* we import an interface from nmm2 source code and declare that as the type of the function parameter
-* the lambda declaration is different (_() => {}_ instead of function _() {}_). This is simply the more modern notation introduced in javascript standard ES6.
+* we import an interface from NMM2 source code and declare that as the type of the function parameter
+* the lambda declaration is different (_() => {}_ instead of function _() {}_). This is the more modern notation introduced in javascript standard ES6. There are differences regarding the _this_ variable inside the lambda but going into that here would be going too far.
 * this code has to be put into a file called _index.ts_ and then compiled to javascript using the _tsc_ compiler. This generates an index.js file you can use like before.
 
 Why would you do this? Besides slightly more pleasant looking code the primary advantage is that during compilation, _tsc_ will check type errors. If for example you have a typo and wrote _registerIcn_ or if you missed a parameter then tsc will let you know immediately.
