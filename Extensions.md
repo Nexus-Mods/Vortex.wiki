@@ -58,17 +58,6 @@ Icon Bars:
 * _application-icons_: icons to start either an external or internal tool.
 * _help-icons_: icons intended to provide in-application help to the user (tutorials, documentation, ...)
 
-# Libraries
-
-your extension can use any external library you want, as long as you have a build process that transpiles the whole extension into one js file.
-You should however try to use the same libraries as NMM2 as far as possible to minimize file size, memory overhead and to avoid inconsistent behaviour.
-
-Here is an incomplete list of libraries you can rely on to exist:
-* all bundled Node.JS libraries: https://nodejs.org/api/
-* all electron libraries: https://github.com/electron/electron/tree/master/docs/api - Do note however that all extension code will be run in a renderer process so for electron apis like _app_ you have to use the _remote_ object.
-* react-bootstrap: https://react-bootstrap.github.io/components.html
-* bluebird: http://bluebirdjs.com/docs/api-reference.html
-
 For the full list, please consult app/package.json in the NMM2 repository.
 
 # Reduce functions
@@ -87,6 +76,12 @@ See _NMM2/src/extensions_.
 # Complex Extensions
 
 When you write your extension you should have an eye on NMM2s dependencies in _app/package.json_. These are packages that NMM2 will be bundled with so you can use them without any problems And you should try, as far as possible, to limit yourself to these packages.
-You may however end up in the situation that these packages are just not enough. The extension mechanism in NMM2 doesn't allow you to introduce new node_modules so what you have to do is to _bundle_ your extension. You will use a tool like webpack or browserify that are built to bundle up an application and all its dependencies into a single javascript file.
+You may however end up in the situation that these packages are just not enough. The extension mechanism in NMM2 doesn't allow you to introduce new node_modules so what you have to do is to _bundle_ your extension. You can use a tool like webpack or browserify that bundle up an application and all its dependencies into a single javascript file.
 In this process you can leave out dependencies shipping with NMM2 (everything in _app/package.json_ as well as node/electron modules).
 We will provide a minimal sample extension set up to bundle using webpack.
+
+Here is an incomplete list of libraries you can rely on to exist:
+* all bundled Node.JS libraries: https://nodejs.org/api/
+* all electron libraries: https://github.com/electron/electron/tree/master/docs/api - Do note however that all extension code will be run in a renderer process so for main-process apis like _app_ you have to use the _remote_ object.
+* react-bootstrap: https://react-bootstrap.github.io/components.html
+* bluebird: http://bluebirdjs.com/docs/api-reference.html
