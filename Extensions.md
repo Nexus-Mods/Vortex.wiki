@@ -58,7 +58,8 @@ Icon Bars:
 * _application-icons_: icons to start either an external or internal tool.
 * _help-icons_: icons intended to provide in-application help to the user (tutorials, documentation, ...)
 
-For the full list, please consult app/package.json in the NMM2 repository.
+Please note that Extensions can themselves introduce register-functions to be extended so you get extensions for extensions.
+With those register functions you can not assume they exist in the context object so you have to test them to not be _undefined_ before calling.
 
 # Reduce functions
 
@@ -85,3 +86,5 @@ Here is an incomplete list of libraries you can rely on to exist:
 * all electron libraries: https://github.com/electron/electron/tree/master/docs/api - Do note however that all extension code will be run in a renderer process so for main-process apis like _app_ you have to use the _remote_ object.
 * react-bootstrap: https://react-bootstrap.github.io/components.html
 * bluebird: http://bluebirdjs.com/docs/api-reference.html
+
+For the full list, please consult app/package.json in the NMM2 repository.
