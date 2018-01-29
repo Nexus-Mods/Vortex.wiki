@@ -18,6 +18,7 @@ info.json
 
 This should be fairly self-explanatory, it's a file containing meta information about your extension.
 At this time this information is solely used to display to the user but in the future we intend to implement some more sophisticated extension management like a browser for extensions and automatic updates. Therefore please make sure you set proper values.
+
 The version has to follow semantic versioning.
 From here on out examples will only contain the javascript code, not this json file, but a complete extension does still need one.
 
@@ -39,7 +40,7 @@ In this case all it does is register an action which will appear as a button (la
 
 ## Installation
 
-To install an extension, simply create a directory with arbitrary name in "C:\Users\<your windowsuser name>\AppData\Roaming\vortex\plugins" and place those two files there.
+To install an extension, simply create a directory with arbitrary name in `C:\Users\<your windowsuser name>\AppData\Roaming\vortex\plugins` and place those two files there.
 
 ## The _init_ function
 
@@ -51,36 +52,39 @@ Usually you do not have to care about this, just don't try to be smart with the 
 The context object is your window into Vortex and you will be using it a lot.
 During the init call however it is a bit magical and you should know about this:
 When you call a function on context during the init function that call is deferred until later, it has no immediate effect. It doesn't even fail if the function you call doesn't exist.
-Also you can _add_ arbitrary functions to context, which allows others to write extensions that augment _your_ extension (We will have an example further down).
+Also you can _add_ arbitrary functions to context, which allows other Extensions to augment yours (We will have an example in a later tutorial).
+
 Since all calls to context are deferred you don't even have to care about the order in which extensions get loaded, your extension can build on another one and even if yours is loaded first it will still work. Magic.
 
 ### optional
 
-However, if you call a function and it turns out that function doesn't exist (i.e. the extension you build on wasn't loaded), your extension is automatically also not loaded either.
-_Unless_ you called instead used the _context.optional_ object like so
+However, if you call a function and it turns out that function doesn't exist (i.e. the extension you build on wasn't loaded), your extension is not loaded either, meaning the init function ran but all the calls on context aren't (another reason you shouldn't be doing anything else during init, otherwise your extension might have an effect even when it's not successfully loaded).
+
+You can however use the _context.optional_ object like so
 ```
 context.optional.registerAction(...)
 ```
-Now if it turns out there is no registerAction function that call simply has no effect but everything else still works.
+Now if it turns out there is no registerAction function that call simply has no effect but everything else you register still works.
 
 ### register...
 
-It's not technically required but convention that functions you can call on context that somehow add to Vortex, i.e. adding ui elements, are called registerSomething, like the "registerAction" function you saw before.
+It's not technically required but convention is that functions you can call on context that somehow add to Vortex (e.g. adding ui elements) are called register_Something_, like the "registerAction" function you saw before.
 See the reference to get a complete list.
 
 ### once
 
-As mentioned before, you should use the init function only to register your functionality with vortex. This way you can add ui elements to vortex, event handlers, callbacks for when certain kinds of data changes and so on.
+As mentioned before, you should use the init function only to register your functionality with vortex. This way you can add ui elements to vortex, event handlers, callbacks for when data changes and so on.
 
 If you want to do anything else at startup you can use the once function like this:
 ```
 context.once(() => alert('Yay, started successfully'))
 ```
 
-This function is called once Vortex is fully started so all state is loaded and extensions have registered their functionality, but there is no promise for the order in which once functions get called.
-("once" is called on the renderer process which is where you should be doing almost everything. If you're absolutely certain you need your code to run on the main process, use onceMain instead)
+This function is called once Vortex is fully started and only if your extension becomes active. At this point all state is loaded and loaded extensions have registered their functionality, but there is no promise for the order in which _once_ functions get called.
+("once" is called on the renderer process which is where you should be doing almost everything. If you're absolutely certain you need your code to run on the main process, use _onceMain_ instead)
 
 ### api
 
 This object contains functions you can use to get or change data in vortex and to connect with other parts of it (including extensions). You will probably be using this _a lot_ and it's safe to pass it around as a function parameter, save a reference, bind it to a function, ...
-See the API reference for more on context.api
+
+See the API reference for more on _context.api_.
