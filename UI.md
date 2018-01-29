@@ -80,6 +80,7 @@ The example generates html like this (slightly simplified):
 
 So _React.createElement(MainPage, ..._ generates a div with class _main-page_, nothing too scary.
 The real magic happens behind the scenes in that React will automagically update subtrees like these as properties change without touching the parts of the DOM that didn't change.
+
 **This is important: React components update automatically when its props change but only if react is aware of the change! If you find a UI component doesn't update, this is almost certainly the reason. I'll go into this in later tutorials.**
 
 ## Functional Programming
