@@ -1,3 +1,3 @@
-Welcome to the NMM2 wiki!
+Welcome to the Vortex wiki!
 
 [[Writing Extensions|Extensions]]
