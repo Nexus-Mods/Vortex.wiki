@@ -2,12 +2,12 @@ This thread will list the common issues along with the solutions/workarounds. Th
 
 * [Vortex 1.8+ on Windows 7/8/8.1](#vortex-18-on-windows-7881)
 * [The procedure entry point DiscardVirtualMemory could not be located in the dynamic link library KERNAL32.dll](#plugins-section-not-showing-bethesda-games)
-* [Microsoft .NET - Check Failed (Vortex 1.6.0+)](https://github.com/Nexus-Mods/Vortex/wiki/Vortex-Troubleshooting#microsoft-net---check-failed-vortex-167)
-* [Plugins Section not showing (Bethesda games)](https://github.com/Nexus-Mods/Vortex/wiki/Vortex-Troubleshooting#plugins-section-not-showing-bethesda-games)
-* [Vortex is only showing a white screen](https://github.com/Nexus-Mods/Vortex/wiki/Vortex-Troubleshooting#vortex-is-only-showing-a-white-screen)
-* [Extension failed to load](https://github.com/Nexus-Mods/Vortex/wiki/Vortex-Troubleshooting#extension-failed-to-load)
-* [Startup failed - Vortex is already running](https://github.com/Nexus-Mods/Vortex/wiki/Vortex-Troubleshooting#startup-failed---vortex-is-already-running)
-* [Error 401 (Vortex 1.9+)](https://github.com/Nexus-Mods/Vortex/wiki/Vortex-Troubleshooting#error-401---vortex-19)
+* [Microsoft .NET - Check Failed (Vortex 1.6.0+)](#microsoft-net---check-failed-vortex-167)
+* [Plugins Section not showing (Bethesda games)](#plugins-section-not-showing-bethesda-games)
+* [Vortex is only showing a white screen](h#vortex-is-only-showing-a-white-screen)
+* [Extension failed to load](#extension-failed-to-load)
+* [Startup failed - Vortex is already running](#startup-failed---vortex-is-already-running)
+* [Error 401 (Vortex 1.9+)](#error-401---vortex-19)
 
 ## Vortex 1.8+ on Windows 7/8/8.1
 
@@ -195,7 +195,7 @@ The following cases are still so fuzzy I don't know when they occur and if they 
 
 ![535B2sP](https://github.com/Nexus-Mods/Vortex/assets/26166085/6031ec34-21b1-4462-8810-bb0d46fd315a)
 
-If you have encountered either of the issues above, please see the [Plugins Section not showing]() solution above.
+If you have encountered either of the issues above, please see the [Plugins Section not showing](#plugins-section-not-showing-bethesda-games) solution above.
 
 ## Startup failed - Vortex is already running
 
