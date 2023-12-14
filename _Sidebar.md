@@ -1,12 +1,14 @@
-[Vortex](https://github.com/Nexus-Mods/Vortex/wiki)
+Vortex
+- About
+- Install
+- [Troubleshooting](https://github.com/Nexus-Mods/Vortex/wiki/Vortex-Troubleshooting)
+- Developers
+  - How to Build
+  - Extensions
+    - How to write
+    - How to package
 
-  * Install
-  * [Troubleshooting](https://github.com/Nexus-Mods/Vortex/wiki/Vortex-Troubleshooting)
-  * Developers
-    * How to Build
-    * Extensions
-      * How to write
-      * How to package
+Games
 
 - Starfield
   - Troubleshooting
@@ -18,4 +20,9 @@
     - How to build
 - Valheim
 - Bannerlord
+
+Tools
+
 - BepInEx
+
+
