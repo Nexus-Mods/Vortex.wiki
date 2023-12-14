@@ -1,7 +1,7 @@
 [Vortex](https://github.com/Nexus-Mods/Vortex/wiki)
 
   * Install
-  * Troubleshooting
+  * [Troubleshooting](https://github.com/Nexus-Mods/Vortex/wiki/Vortex-Troubleshooting)
   * Developers
     * How to Build
     * Extensions
