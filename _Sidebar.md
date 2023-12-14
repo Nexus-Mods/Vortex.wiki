@@ -17,3 +17,6 @@
   - Troubleshooting
   - Developers
     - How to build
+- Valheim
+- Bannerlord
+- BepInEx
