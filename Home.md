@@ -1,3 +1,1 @@
-Welcome to the Vortex wiki!
-
-[[Writing Extensions|Extensions]]
+Welcome to the Vortex Wiki!
