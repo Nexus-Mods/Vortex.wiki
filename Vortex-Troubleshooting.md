@@ -1,13 +1,13 @@
 This thread will list the common issues along with the solutions/workarounds. These problems are most often not a fault with Vortex but represent common configuration errors.
 
-* [Vortex 1.8+ on Windows 7/8/8.1](https://github.com/Nexus-Mods/Vortex/wiki/Vortex-Troubleshooting#vortex-18-on-windows-7881)
-* [The procedure entry point DiscardVirtualMemory could not be located in the dynamic link library KERNAL32.dll](https://forums.nexusmods.com/index.php?/topic/12891273-common-solutions-megathread/&do=findComment&comment=124189833)
-* [Microsoft .NET - Check Failed (Vortex 1.6.7+)](https://forums.nexusmods.com/index.php?/topic/12891273-common-solutions-megathread/&do=findComment&comment=124190193)
-* [Plugins Section not showing (Bethesda games)](https://forums.nexusmods.com/index.php?/topic/12891273-common-solutions-megathread/&do=findComment&comment=124189977)
-* [Vortex is only showing a white screen](https://forums.nexusmods.com/index.php?/topic/12891273-common-solutions-megathread/&do=findComment&comment=124190298)
-* [Extension failed to load](https://forums.nexusmods.com/index.php?/topic/12891273-common-solutions-megathread/&do=findComment&comment=125212812)
-* [Startup failed - Vortex is already running](https://forums.nexusmods.com/index.php?/topic/12891273-common-solutions-megathread/&do=findComment&comment=125689722)
-* [Error 401 (Vortex 1.9+)](https://forums.nexusmods.com/index.php?/topic/12891273-common-solutions-megathread/&do=findComment&comment=127008210)
+* [Vortex 1.8+ on Windows 7/8/8.1](#vortex-18-on-windows-7881)
+* [The procedure entry point DiscardVirtualMemory could not be located in the dynamic link library KERNAL32.dll](#plugins-section-not-showing-bethesda-games)
+* [Microsoft .NET - Check Failed (Vortex 1.6.0+)](https://github.com/Nexus-Mods/Vortex/wiki/Vortex-Troubleshooting#microsoft-net---check-failed-vortex-167)
+* [Plugins Section not showing (Bethesda games)](https://github.com/Nexus-Mods/Vortex/wiki/Vortex-Troubleshooting#plugins-section-not-showing-bethesda-games)
+* [Vortex is only showing a white screen](https://github.com/Nexus-Mods/Vortex/wiki/Vortex-Troubleshooting#vortex-is-only-showing-a-white-screen)
+* [Extension failed to load](https://github.com/Nexus-Mods/Vortex/wiki/Vortex-Troubleshooting#extension-failed-to-load)
+* [Startup failed - Vortex is already running](https://github.com/Nexus-Mods/Vortex/wiki/Vortex-Troubleshooting#startup-failed---vortex-is-already-running)
+* [Error 401 (Vortex 1.9+)](https://github.com/Nexus-Mods/Vortex/wiki/Vortex-Troubleshooting#error-401---vortex-19)
 
 ## Vortex 1.8+ on Windows 7/8/8.1
 
