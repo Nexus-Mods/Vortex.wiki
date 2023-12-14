@@ -28,24 +28,16 @@ As of version 1.8, Vortex is no longer compatible with older versions of Windows
 
 ## Plugins Section not showing (Bethesda games)
 
- 
-
 The Plugins tab only appears for supported games: Skyrim, Skyrim SE, Fallout 3/New Vegas/4, Oblivion, Morrowind, Enderal, Nehrim. If you are managing a different game, it is not expected to appear.
-
- 
 
 Vortex may load up but will not feature a "Plugins" tab in the left navigation. This usually means the extension controlling the load order failed to initialise. You can verify this by going to "Extensions" click "Show Bundled" at the top of the page and search for "Gamebyro Plugin Management" it will either say "Failed" or "Disabled" next to it.
 
- 
-
 To resolve it take the following steps:
 
- 
-
-If the status is "Disabled" try enabling it and restarting the Vortex.
-Close Vortex, reinstall the latest Visual C++ Redistributable from [here](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads). (x64 version)
-Restart Vortex.
-If the problem persists, it's likely that a security application on your PC is preventing Vortex from loading the module correctly.
+* If the status is "Disabled" try enabling it and restarting the Vortex.
+* Close Vortex, download and install the latest Visual C++ Redistributable x64 from [Microsoft](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads).
+* Restart Vortex.
+* If the problem persists, it's likely that a security application on your PC is preventing Vortex from loading the module correctly.
 
 ## Microsoft .NET - Check Failed (Vortex 1.6.7+)
 
