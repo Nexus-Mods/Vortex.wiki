@@ -16,15 +16,15 @@ Users on Windows 7/8/8.1 will receive the following error on start-up.
 The procedure entry point DiscardVirtualMemory could not be located in the dynamic link library KERNAL32.dll
 As of version 1.8, Vortex is no longer compatible with older versions of Windows. We recommend updating to Windows 10 or 11 where possible, but for users who cannot do that the steps below will allow them to continue modding on the last version of the app which supports their version of Windows.
 
- 
+* Download [Vortex v1.7.8](https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=1937&game_id=2295).
+* Temporarily disable the internet connection to your PC - Important: Failing to do this will cause Vortex to auto-update to the latest version.
+* Install Vortex 1.7.8 over the top of the current version.
+* Start Vortex, ignoring any warnings about downgrading.
+* Open "Settings > Vortex > Update" and select "No automatic update".
+* Restore the internet connection to your PC and restart Vortex.
 
-Download the [Vortex 1.7.8 installer](https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=1937&game_id=2295). (Custom location version [here](https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=1938&game_id=2295)).
-Temporarily disable the internet connection to your PC - Important: Failing to do this will cause Vortex to auto-update to the latest version.
-Install Vortex 1.7.8 over the top of the current version.
-Start Vortex, ignoring any warnings about downgrading.
-Open "Settings -> Vortex -> Update" and select "No automatic update".
-Restore the internet connection to your PC and restart Vortex.
-Please note we cannot provide support for using on an outdated version of Vortex. If you encounter an issue it may have already been addressed in the latest release.
+> [!IMPORTANT]  
+> We cannot provide support for using on an outdated version of Vortex. If you encounter an issue it may have already been addressed in the latest release.
 
 ## Plugins Section not showing (Bethesda games)
 
