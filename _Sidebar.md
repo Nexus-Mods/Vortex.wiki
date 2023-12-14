@@ -1,4 +1,4 @@
-Vortex
+### Vortex
 - About
 - Install
 - [Troubleshooting](https://github.com/Nexus-Mods/Vortex/wiki/Vortex-Troubleshooting)
@@ -7,9 +7,7 @@ Vortex
   - Extensions
     - How to write
     - How to package
-
-Games
-
+### Games
 - Starfield
   - Troubleshooting
   - Developers
