@@ -1,6 +1,6 @@
 This thread will list the common issues along with the solutions/workarounds. These problems are most often not a fault with Vortex but represent common configuration errors.
 
-* [Vortex 1.8+ on Windows 7/8/8.1](https://github.com/Nexus-Mods/Vortex/wiki/_new#vortex-18-on-windows-7881)
+* [Vortex 1.8+ on Windows 7/8/8.1](https://github.com/Nexus-Mods/Vortex/wiki/Vortex%E2%80%90Troubleshooting#vortex-18-on-windows-7881)
 * [The procedure entry point DiscardVirtualMemory could not be located in the dynamic link library KERNAL32.dll](https://forums.nexusmods.com/index.php?/topic/12891273-common-solutions-megathread/&do=findComment&comment=124189833)
 * [Microsoft .NET - Check Failed (Vortex 1.6.7+)](https://forums.nexusmods.com/index.php?/topic/12891273-common-solutions-megathread/&do=findComment&comment=124190193)
 * [Plugins Section not showing (Bethesda games)](https://forums.nexusmods.com/index.php?/topic/12891273-common-solutions-megathread/&do=findComment&comment=124189977)
