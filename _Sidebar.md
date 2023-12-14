@@ -1,13 +1,12 @@
 [Home](https://github.com/Nexus-Mods/Vortex/wiki)
 
-  * Vortex
-    * Install
-    * Troubleshooting
-    * Developers
-      * How to Build
-      * Extensions
-        * How to write
-        * How to package
+  * Install
+  * Troubleshooting
+  * Developers
+    * How to Build
+    * Extensions
+      * How to write
+      * How to package
 
 - Starfield
   - Troubleshooting
