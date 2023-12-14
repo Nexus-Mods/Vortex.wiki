@@ -1,6 +1,5 @@
 [Home](https://github.com/Nexus-Mods/Vortex/wiki)
-<details>
-  <summary>Vortex</summary>  
+
   * Vortex
     * Install
     * Troubleshooting
@@ -9,7 +8,6 @@
       * Extensions
         * How to write
         * How to package
-</details>
 
 - Starfield
   - Troubleshooting
