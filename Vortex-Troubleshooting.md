@@ -107,45 +107,118 @@ Under Settings > Workarounds > Installer Sandbox, there is an option to disable 
 
 ## Vortex is only showing a white screen
 
-If you have encountered a crash where Vortex turns into a white box and restarts, please see the thread below:
- 
+If you have encountered a crash where Vortex turns into a white box and restarts. Often you are then presented with an error message that Vortex crashed and to send in the report. 
 
-https://forums.nexusmods.com/index.php?/topic/7151166-whitescreen-reasons/page-1
+Very often these reports are made anonymously so we have no opportunity to reply to the user to get additional info, but in recent months almost none of these reports indicated a problem with Vortex itself. 
+
+### Vortex crashes when trying to install certain (not all) mods with a C# scripted installer
+
+**Cause:** Vortex currently (up to 0.16.12, hopefully fixed in the next release) doesn't deal well with unhandled exceptions from the installer script. While Vortex should not crash in this case and instead report a proper error message, even if Vortex did handle the error correctly it's rather likely that the mod installation would still fail.
+
+**Fix:** Please send in a link to any mod that triggers this and as a workaround, see if there is a manual install option
+
+### Vortex crashes when trying to open the settings page
+
+**Cause:** So far the only cause we could identify that caused this was on Windows 7 without the "Platform update" (which is not included in service packs!) What happens is that the "Theme" settings page tries to acquire a list of installed fonts from Windows and due to an incompatibility between the outdated Windows 7 and the library we use to retrieve the fonts, Vortex crashes.
+
+**Fix:** The best solution is to install the platform update. Option 2 is to go to the extensions page and disable the "theme-switcher" extension.
+
+### Vortex crashes trying to install any mod
+
+**Cause:** As far as I know all these reports have an exception code of `0xe0434f4d`. This code indicates a broken .NET install.
+
+**Fix:** Try to update the .NET framework. If that fails, try to uninstall and reinstall .NET entirely. There is also at least one tool on the internet that claims it can repair .NET in this case but I have no idea if it works or if it is even up-to-date.
+
+If you find something that works for you, please let us know. 
+
+### Vortex crashes when the game crashes
+
+**Cause:** All cases I could investigate with these reports had an exception code of 0xe0000008. This indicates the system is out of memory or has other memory related issues.
+ 
+**Fix:** First of all, if you can reproduce this issue, please check your task manager and see how much memory Vortex actually uses around the time of the crash. Vortex itself shouldn't be allocating additional memory while it's sitting in the background but I just want to be sure.
+
+Next, please verify that you have Virtual Memory enabled in Windows (System->Advanced system settings ->Advanced->Performance Options->Advanced (yes, that's three times "Advanced"...)) and that you either have the size managed by the system and there is enough free disk space for two times your RAM or, if you have a custom size set, make sure that the max value is at least 2x your RAM. So if you have 16GB of RAM, you need room for at least 32GB of Virtual Memory.
+
+If this is the case and you still see these crashes, you may want to look into freeing up memory while the game is running: Close all unnecessary applications (including Vortex) while the game is running. If the game is still crashing, disable the more heavy mods.
+
+There is another possible cause: A hardware defect in your RAM modules or an incompatibility between memory modules and mainboard or too much overclocking. These kind of problems can be extremely hard to figure out because they may occur inconsistently, when your system is under load and actually accesses the broken bits in the module. The only way to know for sure if your RAM is ok and can deal with the clock is to run a proper ram check. How do you know if the ram check is "proper"? It runs under dos and takes at least a couple of hours. There is no way to test the entire RAM from a windows application and there is no way to do a stress test in a few seconds, any windows application that claims to test your RAM and is done in 5 minutes is snake oil.
+
+### Vortex crashes due to some other Program injecting unstable code into the Vortex process
+
+**Cause:** Some applications need to inject their own code into other programs to do their thing, this is usually applications that have system-wide effect (like changing how all windows applications look or how they appear in the task bar). When that code isn't stable, it can easily crash the host process.
+
+Programs we have seen cause crashes in Vortex so far:
+
+- Bins (1UPIndustries) 
+
+(Several of the "Unidentified exception"s below probably also fall into this category)
+
+**Fix:** First, check if there is an update to that application. Is it even still maintained?
+
+If there is no update or the update made no difference, well, you can either uninstall the application or live with the crashes, guess that would depend on how frequent they are.
+
+The following cases are still so fuzzy I don't know when they occur and if they actually crash Vortex:
+
+### Unidentified exception 1
+
+**Cause:** The exception involves the windows codec library trying to decode a jpg file, invoked from the windows thumbnail subsystem. My best guess is that this crash happens when Vortex opens a native file dialog (e.g. when you change the mod) and then the windows dialog trips on a broken image thumbnail. This exception may not actually crash Vortex, it presumably doesn't crash other applications but only triggers the corresponding notification. Please let us know if you know more.
+
+**Fix:** ??? Maybe installing a system update helps? If you manage to identify the broken thumbnail, remove it? If Vortex doesn't actually crash - live with it?
+
+### Unidentified exception 2
+
+**Cause:** The exception involves an antiquated version of msxml, included from some strange application hook belonging to an antiquated version of Microsoft Office. Why Office is even involved I don't know, much less why it would crash but apparently it's happens as electron (the framework used by Vortex) tries to look up an ICC monitor profile and somehow this Office module is consulted. The crash thus probably involves a broken xml file belonging to an ICC profile managed by Office? Honestly don't know.
+
+**Fix:** Update Microsoft Office?
+
+### Unidentified exception 3
+
+**Cause:** The exception involves some windows assistance library (assistance as in: high contrast mode or text-to-speech for the visually impaired, that kind of things).
+
+**Fix:** If you have such a "Ease of Access" features enabled and Vortex crashes, please let us know exactly which features you're using.
+
+### Unidentified exception 4
+
+**Cause:** The exception involves some drag&drop library within electron. It looks like this might be related to a bug in electron, but it's quite rare and I haven't been able to reproduce it.
+
+**Fix:** If you find that Vortex is crashing when you do certain drag&drop operations, please let us know exactly what triggers the exception.
+
+### Unidentified exception 5
+
+**Cause: **The exception involves some ATI driver component or ATI layout tool or "AMD Hydra Vision".
+
+**Fix:** Update the driver - uninstall the layout tool/hydra vision. I didn't find much about the layout tool (layout as in: affecting how windows are laid out on the screen) but from what I understand it was abandoned and hopelessly outdated 5 years ago. Hydra vision has been outdated and unsupported since 2016.
 
 ## Extension failed to load
 
- 
+![sSshdNh](https://github.com/Nexus-Mods/Vortex/assets/26166085/b2cf6e3d-c1ca-4294-bd8d-d25137af7e5f)
 
-sSshdNh.png
+![535B2sP](https://github.com/Nexus-Mods/Vortex/assets/26166085/6031ec34-21b1-4462-8810-bb0d46fd315a)
 
- 
-
-535B2sP.png
-
- 
-
-If you have encountered either of the issues above, please see the solution [here](https://forums.nexusmods.com/index.php?/topic/12891273-common-solutions-megathread/&do=findComment&comment=124189977).
+If you have encountered either of the issues above, please see the [Plugins Section not showing]() solution above.
 
 ## Startup failed - Vortex is already running
 
-bLC6FCq.png
+![bLC6FCq](https://github.com/Nexus-Mods/Vortex/assets/26166085/cc8cd79e-3111-431a-99ac-3a0f4c65d00d)
+
 If you have encountered the issue above and you cannot see any running instance of Vortex anywhere in the Task Manager, please try the steps below.
-Restart your PC - verify that the issue still occurs after a full restart of Windows.
-Double-check Task Manager (the following step can cause damage to your modded setup if done incorrectly!)
-Head to the "%appdata%\Vortex\state.v2" folder and delete the file called "LOCK".
-Restart your PC.
-Start Vortex again.
+
+* Restart your PC - verify that the issue still occurs after a full restart of Windows.
+* Double-check Task Manager (the following step can cause damage to your modded setup if done incorrectly!)
+* Head to the "%APPDATA%\Vortex\state.v2" folder and delete the file called "LOCK".
+* Restart your PC.
+* Start Vortex again.
+
 This issue is often caused by some kind of application on the user's machine preventing Vortex from properly deleting the "LOCK" file when it shuts down.
 
 ## Error 401 - Vortex 1.9+
 
-vD4qu54.png
-
-
+![vD4qu54](https://github.com/Nexus-Mods/Vortex/assets/26166085/c9051fc0-26ea-4802-8f13-ea4c3fb80139)
 
 If you have encountered the issue above it usually occurs in Vortex 1.9+ when you've left the application idle for more than 6 hours. The solution is quite simple.
 
-Log out and back into Vortex and retry.
-If step 1 fails, try restarting Vortex.
-If neither of these options work, there may be a different problem such as the mod you're trying to download has been removed or your local security software is causing errors.
+* Log out and back into Vortex and retry.
+* If step 1 fails, try restarting Vortex.
+* If neither of these options work, there may be a different problem such as the mod you're trying to download has been removed or your local security software is causing errors.
+
 This issue is caused by the recent switch to OAuth having an expiry time of 6 hours and some parts of the Vortex application do not currently refresh your session before making a request. A fix for this will be available in a future release.
