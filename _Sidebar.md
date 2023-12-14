@@ -2,7 +2,16 @@
 - Vortex
   - Install
   - Troubleshooting
+  - Developers
+    - How to Build
+    - Extensions
+      - How to write
+      - How to package
 - Starfield
   - Troubleshooting
+  - Developers
+    - How to build
 - Baldur's Gate 3
   - Troubleshooting
+  - Developers
+    - How to build
