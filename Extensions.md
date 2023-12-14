@@ -37,13 +37,13 @@ If you prefer, you can write your extension in any programming language that get
 
 ## Installation
 
-To install an extension, simply create a directory with arbitrary name in C:\Users\<your windowsuser name>\AppData\Roaming\vortex\plugins and place those two files there.
+To install an extension, simply create a directory with an arbitrary name in `C:\Users\<username>\AppData\Roaming\vortex\plugins` and place those two files there.
 
-## The init function
+## The `init` function
 
 The init function will be called twice while Vortex starts up. This is because the work Vortex does is split up into two system processes and your extensions may affect both. Usually you do not have to care about this, just don’t try to be smart with the init function. The only thing you should be doing is register your functionality with vortex. If you do any processing, it may be done twice. If you try to interact with Vortex (apart from registering stuff) it may not be fully initialized at that time.
 
-## The context object
+## The `context` object
 
 Reference: [IExtensionContext](https://nexus-mods.github.io/vortex-api/api/interfaces/types.iextensioncontext.html)
 
@@ -81,12 +81,12 @@ context.once(() => alert('Yay, started successfully'))
 
 This function is called once Vortex is fully started and only if your extension becomes active. At this point all state is loaded and loaded extensions have registered their functionality, but there is no promise for the order in which once functions get called. (“once” is called on the renderer process which is where you should be doing almost everything. If you’re absolutely certain you need your code to run on the main process, use onceMain instead)
 
-### api
+### API
 
 Reference: [IExtensionApi](https://nexus-mods.github.io/vortex-api/api/interfaces/types.iextensionapi.html)
 
-This object contains functions you can use to get or change data in vortex and to connect with other parts of it (including extensions). You will probably be using this a lot and it’s the part of context you care about after the init call. It’s safe to pass api around as a function parameter, save a reference, bind it to a function, …
+This object contains functions you can use to get or change data in Vortex and to connect with other parts of it (including extensions). You will probably be using this a lot and it’s the part of context you care about after the init call. It’s safe to pass api around as a function parameter, save a reference, bind it to a function etc
 
-## Further reading:
+## Further reading
 
 We suggest reading about [Packaging Extensions](https://nexus-mods.github.io/vortex-api/2020/09/01/Packaging-extensions.html) or [Project Management](https://nexus-mods.github.io/vortex-api/2020/09/05/Project-Management.html) next.
