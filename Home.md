@@ -1,1 +1,1 @@
-Welcome to the Vortex Wiki!
+Welcome to the Vortex Wiki
