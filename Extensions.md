@@ -37,7 +37,7 @@ If you prefer, you can write your extension in any programming language that get
 
 ## Installation
 
-To install an extension, simply create a directory with an arbitrary name in `C:\Users\<username>\AppData\Roaming\vortex\plugins` and place those two files there.
+To install an extension, simply create a directory with an arbitrary name in `%AppData%\Roaming\Vortex\plugins` and place those two files there.
 
 ## The `init` function
 
