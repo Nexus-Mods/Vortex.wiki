@@ -17,8 +17,7 @@
 - BepInEx
 
 **Developers**
-- How to Build
-- Extensions
+- [Extensions](https://github.com/Nexus-Mods/Vortex/wiki/Extensions)
 - References
 - Vortex API
 
