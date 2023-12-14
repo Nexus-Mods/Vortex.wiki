@@ -1,4 +1,4 @@
-[Home](https://github.com/Nexus-Mods/Vortex/wiki)
+[Vortex](https://github.com/Nexus-Mods/Vortex/wiki)
 
   * Install
   * Troubleshooting
