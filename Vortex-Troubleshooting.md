@@ -46,3 +46,61 @@ If the status is "Disabled" try enabling it and restarting the Vortex.
 Close Vortex, reinstall the latest Visual C++ Redistributable from [here](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads). (x64 version)
 Restart Vortex.
 If the problem persists, it's likely that a security application on your PC is preventing Vortex from loading the module correctly.
+
+## Microsoft .NET - Check Failed (Vortex 1.6.7+)
+
+
+dotnetvortex.pngdotnetvortex2.png
+
+
+From Vortex 1.6.7 and onwards users are required to have a working installation of .NET 6. If you are seeing either of the errors above, please follow the steps in the article below:
+
+
+Solution: https://modding.wiki/en/vortex/users/dotnet
+
+## Vortex is only showing a white screen
+
+ 
+
+If you have encountered a crash where Vortex turns into a white box and restarts, please see the thread below:
+ 
+
+https://forums.nexusmods.com/index.php?/topic/7151166-whitescreen-reasons/page-1
+
+## Extension failed to load
+
+ 
+
+sSshdNh.png
+
+ 
+
+535B2sP.png
+
+ 
+
+If you have encountered either of the issues above, please see the solution [here](https://forums.nexusmods.com/index.php?/topic/12891273-common-solutions-megathread/&do=findComment&comment=124189977).
+
+## Startup failed - Vortex is already running
+
+bLC6FCq.png
+If you have encountered the issue above and you cannot see any running instance of Vortex anywhere in the Task Manager, please try the steps below.
+Restart your PC - verify that the issue still occurs after a full restart of Windows.
+Double-check Task Manager (the following step can cause damage to your modded setup if done incorrectly!)
+Head to the "%appdata%\Vortex\state.v2" folder and delete the file called "LOCK".
+Restart your PC.
+Start Vortex again.
+This issue is often caused by some kind of application on the user's machine preventing Vortex from properly deleting the "LOCK" file when it shuts down.
+
+## Error 401 - Vortex 1.9+
+
+vD4qu54.png
+
+
+
+If you have encountered the issue above it usually occurs in Vortex 1.9+ when you've left the application idle for more than 6 hours. The solution is quite simple.
+
+Log out and back into Vortex and retry.
+If step 1 fails, try restarting Vortex.
+If neither of these options work, there may be a different problem such as the mod you're trying to download has been removed or your local security software is causing errors.
+This issue is caused by the recent switch to OAuth having an expiry time of 6 hours and some parts of the Vortex application do not currently refresh your session before making a request. A fix for this will be available in a future release.
