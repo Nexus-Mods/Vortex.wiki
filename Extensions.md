@@ -39,11 +39,11 @@ If you prefer, you can write your extension in any programming language that get
 
 To install an extension, simply create a directory with arbitrary name in C:\Users\<your windowsuser name>\AppData\Roaming\vortex\plugins and place those two files there.
 
-### The init function
+## The init function
 
 The init function will be called twice while Vortex starts up. This is because the work Vortex does is split up into two system processes and your extensions may affect both. Usually you do not have to care about this, just don’t try to be smart with the init function. The only thing you should be doing is register your functionality with vortex. If you do any processing, it may be done twice. If you try to interact with Vortex (apart from registering stuff) it may not be fully initialized at that time.
 
-The context object
+## The context object
 
 Reference: [IExtensionContext](https://nexus-mods.github.io/vortex-api/api/interfaces/types.iextensioncontext.html)
 
@@ -51,7 +51,7 @@ The context object is your window into Vortex and you will be using it a lot. Du
 
 Since all calls to context are deferred you don’t even have to care about the order in which extensions get loaded, your extension can build on another one and even if yours is loaded first it will still work. Magic.
 
-optional
+### `optional`
 
 However, if you call a function and it turns out that function doesn’t exist (i.e. the extension you build on wasn’t loaded), your extension is not loaded either, meaning the init function ran but all the calls on context aren’t (another reason you shouldn’t be doing anything else during init, otherwise your extension might have an effect even when it’s not successfully loaded).
 
@@ -63,13 +63,13 @@ context.optional.registerAction(...)
 
 Now if it turns out there is no registerAction function that call simply has no effect but everything else you register still works.
 
-register…
+### `register…`
 
 It’s not technically required but convention is that functions you can call on context that somehow add to Vortex (e.g. adding ui elements) are called register_Something_, like the “registerAction” function you saw before. See the reference to get a complete list.
 
 One thing to keep in mind: Any more complex extension will probably “register” multiple things, multiple buttons, screens, callbacks, … that together form one feature. There is no implicit/automatic connection between the things your extension adds to Vortex. “registerAction” in this example had to say which action group to add a button to, if the extension had also registered a separate navigation page, the button wouldn’t automatically have been added to that. Very commonly you may write an extension to support a game (registerGame) and then you might need an installer (registerInstaller) because mods for this game are packaged in a specific way. That installer isn’t implicitly only active for that game, it will be considered for any game when the user installs a mod for it and your code has to explicitly check if it can/wants to handle that mod for that game. If it doesn’t your extension may break functionality for other games. But that also means you can write an Installer dealing with multiple/arbitrary games to support generic packaging styles/installer systems.
 
-once
+### `once`
 
 As mentioned before, you should use the init function only to register your functionality with vortex. This way you can add ui elements to vortex, event handlers, callbacks for when data changes and so on.
 
@@ -81,7 +81,7 @@ context.once(() => alert('Yay, started successfully'))
 
 This function is called once Vortex is fully started and only if your extension becomes active. At this point all state is loaded and loaded extensions have registered their functionality, but there is no promise for the order in which once functions get called. (“once” is called on the renderer process which is where you should be doing almost everything. If you’re absolutely certain you need your code to run on the main process, use onceMain instead)
 
-api
+### api
 
 Reference: [IExtensionApi](https://nexus-mods.github.io/vortex-api/api/interfaces/types.iextensionapi.html)
 
