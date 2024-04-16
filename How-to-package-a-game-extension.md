@@ -44,7 +44,7 @@ The thumbnail image that is displayed within Vortex. This image should meet the 
 - Clearly visible on a dark page background
 - Not contain text (the game name is automatically overlayed within Vortex)
 
-#### File Specifications:
+**File Specifications:**
 
 | Specification | Requirement |
 |--|--|
