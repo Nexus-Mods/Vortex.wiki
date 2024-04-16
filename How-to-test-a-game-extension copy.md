@@ -1,0 +1,1 @@
+How to test a game extension
