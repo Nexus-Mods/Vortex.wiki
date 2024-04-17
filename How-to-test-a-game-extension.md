@@ -16,7 +16,7 @@ It's always good practice, even if slightly awkward, to test the extension on a 
 
 ### Another user's computer
 
-The next stage after a clean game install is to test on another user's machine where possible, a friend or colleague can help massively with diagnosing common issues. You will have a greater chance than just doing the above to find incompatibilities with folders and stores. To send an extension to another user to test, follow the same steps in `How to package a game extension` to make sure your archive and files are structured and formatted correctly. You **DO NOT** need to upload to Nexus at this point, just send the user the archive and ask them to extract it to a folder within the `%APPDATA\Vortex\Plugins` folder.
+The next stage after a clean game install is to test on another user's machine where possible, a friend or colleague can help massively with diagnosing common issues. You will have a greater chance than just doing the above to find incompatibilities with folders and stores. To send an extension to another user to test, follow the same steps in [How to package a game extension](How-to-package-a-game-extension) to make sure your archive and files are structured and formatted correctly. You **DO NOT** need to upload to Nexus at this point, just send the user the archive and ask them to extract it to a folder within the `%APPDATA\Vortex\Plugins` folder.
 
 **For example**
 
