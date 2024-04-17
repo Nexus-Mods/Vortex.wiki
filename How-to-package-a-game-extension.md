@@ -54,6 +54,10 @@ The thumbnail image that is displayed within Vortex. This image should meet the 
 	
 Appropriate imagery can be found at a variety of sites, such as [SteamDB](https://steamdb.info/) or [SteamGridDB](https://www.steamgriddb.com/) or even a Google Images search. These images may still need to be cropped and resized to fit the above criteria, an online tool such as [Photopea](https://www.photopea.com/) can help with this.
 
+| Good | Bad |
+|--|--|
+| ![alt text](image-4.png) | ![ ](image-6.png)|
+
 ### `index.js`
 
 The main code entry point of the extension and will be different for supporting each and every game.
