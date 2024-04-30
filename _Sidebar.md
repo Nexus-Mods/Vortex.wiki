@@ -35,42 +35,42 @@
 
 #### General
 
-- [Introduction](/Nexus-Mods/Vortex/wiki/LEGACY-General-Introduction)
-- [Packaging extensions](/Nexus-Mods/Vortex/wiki/LEGACY-General-Packaging-extensions)
-- [Project management](/Nexus-Mods/Vortex/wiki/LEGACY-General-Project-management)
-- [Harmony Patcher Exectuable](/Nexus-Mods/Vortex/wiki/LEGACY-General-Harmony-Patcher-Exectuable)
-- [Vortex Harmony Mod Loader](/Nexus-Mods/Vortex/wiki/LEGACY-General-Vortex-Harmony-Mod-Loader)
-- [Setting up your dev environment](/Nexus-Mods/Vortex/wiki/LEGACY-General-Setting-up-your-dev-environment)
-- [Creating a theme](/Nexus-Mods/Vortex/wiki/LEGACY-General-Creating-a-theme)
-- [Creating a game extension](/Nexus-Mods/Vortex/wiki/LEGACY-General-Creating-a-game-extension)
+- [Introduction](LEGACY-General-Introduction)
+- [Packaging extensions](LEGACY-General-Packaging-extensions)
+- [Project management](LEGACY-General-Project-management)
+- [Harmony Patcher Exectuable](LEGACY-General-Harmony-Patcher-Exectuable)
+- [Vortex Harmony Mod Loader](LEGACY-General-Vortex-Harmony-Mod-Loader)
+- [Setting up your dev environment](LEGACY-General-Setting-up-your-dev-environment)
+- [Creating a theme](LEGACY-General-Creating-a-theme)
+- [Creating a game extension](LEGACY-General-Creating-a-game-extension)
 
 #### Tutorial
 
-- [Creating a Vortex Mod Loader Compatible Mod](/Nexus-Mods/Vortex/wiki/LEGACY-Tutorial-Creating-a-Vortex-Mod-Loader-Compatible-Mod)
-- [Game Extension Creation with Harmony](/Nexus-Mods/Vortex/wiki/LEGACY-Tutorial-Game-Extension-Creation-with-Harmony)
-- [Common patterns Vortex API usage](/Nexus-Mods/Vortex/wiki/LEGACY-Tutorial-Common-patterns-Vortex-API-usage)
-- [Game detection](/Nexus-Mods/Vortex/wiki/LEGACY-Tutorial-Game-detection)
-- [FBLO API Non file based games](/Nexus-Mods/Vortex/wiki/LEGACY-Tutorial-FBLO-API-Non-file-based-games)
-- [BepInEx Extensions Usage](/Nexus-Mods/Vortex/wiki/LEGACY-Tutorial-BepInEx-Extensions-Usage)
-- [File Based Load Order API](/Nexus-Mods/Vortex/wiki/LEGACY-Tutorial-File-Based-Load-Order-API)
-- [QuickBMS](/Nexus-Mods/Vortex/wiki/LEGACY-Tutorial-QuickBMS)
+- [Creating a Vortex Mod Loader Compatible Mod](LEGACY-Tutorial-Creating-a-Vortex-Mod-Loader-Compatible-Mod)
+- [Game Extension Creation with Harmony](LEGACY-Tutorial-Game-Extension-Creation-with-Harmony)
+- [Common patterns Vortex API usage](LEGACY-Tutorial-Common-patterns-Vortex-API-usage)
+- [Game detection](LEGACY-Tutorial-Game-detection)
+- [FBLO API Non file based games](LEGACY-Tutorial-FBLO-API-Non-file-based-games)
+- [BepInEx Extensions Usage](LEGACY-Tutorial-BepInEx-Extensions-Usage)
+- [File Based Load Order API](LEGACY-Tutorial-File-Based-Load-Order-API)
+- [QuickBMS](LEGACY-Tutorial-QuickBMS)
 
 #### UI
 
-- [Introduction](/Nexus-Mods/Vortex/wiki/LEGACY-UI-Introduction)
-- [Vortex In Game Overlay](/Nexus-Mods/Vortex/wiki/LEGACY-UI-Vortex-In-Game-Overlay)
+- [Introduction](LEGACY-UI-Introduction)
+- [Vortex In Game Overlay](LEGACY-UI-Vortex-In-Game-Overlay)
 
 #### Language
 
-- [Asynchronous Code](/Nexus-Mods/Vortex/wiki/LEGACY-Language-Asynchronous-Code)
+- [Asynchronous Code](LEGACY-Language-Asynchronous-Code)
 
 #### Feature
 
-- [Harmony Patcher](/Nexus-Mods/Vortex/wiki/LEGACY-Feature-Harmony-Patcher)
-- [QuickBMS Integration](/Nexus-Mods/Vortex/wiki/LEGACY-Feature-QuickBMS-Integration)
-- [QuickBMS Integration Overhaul](/Nexus-Mods/Vortex/wiki/LEGACY-Feature-QuickBMS-Integration-Overhaul)
-- [QuickBMS Legacy Integration](/Nexus-Mods/Vortex/wiki/LEGACY-Feature-QuickBMS-Legacy-Integration)
+- [Harmony Patcher](LEGACY-Feature-Harmony-Patcher)
+- [QuickBMS Integration](LEGACY-Feature-QuickBMS-Integration)
+- [QuickBMS Integration Overhaul](LEGACY-Feature-QuickBMS-Integration-Overhaul)
+- [QuickBMS Legacy Integration](LEGACY-Feature-QuickBMS-Legacy-Integration)
 
 #### Harmony Patcher
 
-- [Vortex Harmony Mod Loader Mod Types](/Nexus-Mods/Vortex/wiki/LEGACY-HarmonyPatcher-Vortex-Harmony-Mod-Loader-Mod-Types)
+- [Vortex Harmony Mod Loader Mod Types](LEGACY-HarmonyPatcher-Vortex-Harmony-Mod-Loader-Mod-Types)
