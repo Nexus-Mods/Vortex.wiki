@@ -2,7 +2,7 @@
 
 - About
 - Install
-- [Troubleshooting](Vortex/Vortex-Troubleshooting.md)
+- [Troubleshooting](https://github.com/Nexus-Mods/Vortex/wiki/Vortex/Vortex-Troubleshooting.md)
 
 ## Games
 
@@ -26,10 +26,10 @@
 
 ### Extensions
 
-- [How to test a game extension](Developers/Extensions/How-to-test-a-game-extension.md)
-- [How to package a game extension](Developers/Extensions/How-to-package-a-game-extension.md)
-- [How to upload an extension to Nexus](Developers/Extensions/How-to-upload-an-extension-to-nexus.md)
-- [How to submit a game extension for review](Developers/Extensions/How-to-submit-a-game-extension-for-review.md)
+- [How to test a game extension](https://github.com/Nexus-Mods/Vortex/wiki/Developers/Extensions/How-to-test-a-game-extension.md)
+- [How to package a game extension](https://github.com/Nexus-Mods/Vortex/wiki/Developers/Extensions/How-to-package-a-game-extension.md)
+- [How to upload an extension to Nexus](https://github.com/Nexus-Mods/Vortex/wiki/Developers/Extensions/How-to-upload-an-extension-to-nexus.md)
+- [How to submit a game extension for review](https://github.com/Nexus-Mods/Vortex/wiki/Developers/Extensions/How-to-submit-a-game-extension-for-review.md)
 
 ### Legacy
 
