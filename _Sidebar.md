@@ -2,7 +2,7 @@
 
 - About
 - Install
-- [Troubleshooting](/Vortex-Troubleshooting)
+- [Troubleshooting](/Nexus-Mods/Vortex/wiki/Vortex-Troubleshooting)
 
 ## Games
 
