@@ -25,17 +25,17 @@
 
 ### Extensions
 
-- [How to test a game extension](How-to-test-a-game-extension)
-- [How to package a game extension](How-to-package-a-game-extension)
-- [How to upload an extension to Nexus](How-to-upload-an-extension-to-nexus)
-- [How to submit a game extension for review](How-to-submit-a-game-extension-for-review)
+- [How to test a game extension](/Developers/Extensions/How-to-test-a-game-extension.md)
+- [How to package a game extension](/Developers/Extensions/How-to-package-a-game-extension.md)
+- [How to upload an extension to Nexus](/Developers/Extensions/How-to-upload-an-extension-to-nexus.md)
+- [How to submit a game extension for review](/Developers/Extensions/How-to-submit-a-game-extension-for-review.md)
 
 ### Legacy
 
 #### General
 
-- [Creating a game extension](/Legacy/LEGACY-General-Creating-a-game-extension.md)
-- [Packaging extensions](/Legacy/LEGACY-General-Packaging-extensions.md)
+- [Creating a game extension](/Developers/Legacy/LEGACY-General-Creating-a-game-extension.md)
+- [Packaging extensions](/Developers/Legacy/LEGACY-General-Packaging-extensions.md)
 
 
 
