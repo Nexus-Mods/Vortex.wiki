@@ -4,7 +4,7 @@ Please note that modern Unity3D games (likely version 2018 and above) are curren
 
 Given that the patcher is a standalone executable, it is possible to execute it outside Vortex but please note that the mod loader is not designed to install or manage mods on its own.
 
-Patcher arguments
+## Patcher arguments
 
 Any errors which may have occurred during patch injection will be logged inside Vortex’s appdata folder “C:\Users\{YOUR_USERNAME}\AppData\Roaming\Vortex\harmonypatcher.log” [Discuss this article](https://github.com/Nexus-Mods/vortex-api/issues/14)
 
