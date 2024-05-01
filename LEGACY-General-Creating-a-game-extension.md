@@ -1,6 +1,6 @@
 This guide will explain how to create a very basic game extension for Vortex, touching on where to start with some of the more advanced features. It requires a basic understanding of Javascript/programming. I also recommend you use an application with syntax highlighting, such as Visual Studio Code or Notepad++ for the coding sections of the guide.
 
-> As an alternative, simple game extensions can be created without coding using this extension. Not every game can be supported with just that extension but at least in can provide a robust start.
+> As an alternative, simple game extensions can be created without coding using [this extension](https://www.nexusmods.com/site/mods/155). Not every game can be supported with just that extension but at least in can provide a robust start.
 
 Getting set up
 To get started, you first need a version of Vortex to work with. I recommend using the current release of Vortex installed at the default location. If you’re familiar with Github and other development tools you can also follow the instructions on the Vortex Github to clone the repository and build a development environment. To keep things simple, we’ll be using the first option.
@@ -131,7 +131,7 @@ Now we need to create the findGame() function mentioned earlier. This will be wh
 
 Vortex features a utility function called the GameStoreHelper which can easily locate games installed with Steam, GOG, Epic, Origin, EA Play, UPlay and the Windows Store.
 
-> For more information on how to find the Application IDs for the various game stores, see Game Detection.
+> For more information on how to find the Application IDs for the various game stores, see [Game Detection](LEGACY-Tutorial-Game-detection).
 
 Find our game with using a game identifier. In this example, we’ll be searching for games matching our Steam APP ID and GOG App ID:
 
@@ -337,17 +337,17 @@ function installContent(files) {
 
 Now, having passed the test we’ll install the files. In this example, we’re finding the file with the PAK extension and getting the path. Then we remove anything that isn’t on the same level as the PAK file (including extra folders above the PAK). Finally, copy the files into the mod staging folder. This will result in the PAK file being on the top level when opening the mod in a file manager.
 
-It is possible to repeat this section for additional mod installers, especially where a game has different types of mods installed to different locations. Blade & Sorcery is a good example of a game with multiple install paths.
+It is possible to repeat this section for additional mod installers, especially where a game has different types of mods installed to different locations. [Blade & Sorcery](https://github.com/Nexus-Mods/vortex-games/blob/9517c1b4b517f0b87f47672578ce8c9cf37fb675/game-bladeandsorcery/index.js) is a good example of a game with multiple install paths.
 
 The next question you might be asking is “What if a mod has several variants in the same download?”. There is a solution to this, but it does require some cooperation from the mod authors in the community. We discuss Mod Installers in the next section.
 
 ## Mod installers
 
-A useful feature for mod authors is the ability to pack different variants of the same mod into a single package. This can be done by creating a Mod Installer. Vortex is able to process mod installers natively, just be aware that the resulting files from the mod installer will be installed to the ~mods folder.
+A useful feature for mod authors is the ability to pack different variants of the same mod into a single package. This can be done by creating a [Mod Installer](https://modding.wiki/en/vortex/users/How-to-create-mod-installers). Vortex is able to process mod installers natively, just be aware that the resulting files from the mod installer will be installed to the ~mods folder.
 
 ## Publishing your extension
 
-Now you’re ready to share your extension. Please read Packaging Extensions for this.
+Now you’re ready to share your extension. Please read [Packaging Extensions](LEGACY-General-Packaging-extensions) for this.
 
 ## Advanced options
 
@@ -400,6 +400,6 @@ The properties for each tool are as follows:
 
 ## Further reading
 
-- Before you upload your extension, please review our guideline on packing extensions correctly so Vortex can install it without a hitch: Packaging Extensions
-- Games developed using the Unity 3D game engine may require code injection for mods to work. Vortex provides functionality to simplify the download, installation and configuration of the BepInEx mod loader on the user’s machine.
-- If your game extension needs to control the order in which mods get loaded by the game, you can use our FBLO module
+- Before you upload your extension, please review our guideline on packing extensions correctly so Vortex can install it without a hitch: [Packaging Extensions](LEGACY-General-Packaging-extensions)
+- Games developed using the Unity 3D game engine may require code injection for mods to work. Vortex provides functionality to simplify the download, installation and configuration of the [BepInEx](LEGACY-Tutorial-BepInEx-Extensions-Usage) mod loader on the user’s machine.
+- If your game extension needs to control the order in which mods get loaded by the game, you can use our [FBLO](LEGACY-Tutorial-File-Based-Load-Order-API) module

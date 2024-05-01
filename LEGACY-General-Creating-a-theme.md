@@ -1,4 +1,4 @@
-Vortex comes with the ability to customise its appearance to suit you. Whether you want to improve the contrast of colours or just go for something whacky, you have the tools to make Vortex as unique as you like. You view all community submitted themes on Nexus Mods.
+Vortex comes with the ability to customise its appearance to suit you. Whether you want to improve the contrast of colours or just go for something whacky, you have the tools to make Vortex as unique as you like. You view all community submitted themes on [Nexus Mods](https://www.nexusmods.com/site/mods/categories/13/).
 
 ## Getting Started
 

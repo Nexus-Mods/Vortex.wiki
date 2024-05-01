@@ -2,7 +2,7 @@ So far we have always edited two files, info.json and index.js but the moment yo
 
 The following describes a sample extension that can be found at https://github.com/Nexus-Mods/Vortex/tree/master/samples/sample-extension
 
-Instead of copy & pasting these files you can create a scaffolding for an extension by creating an empty directory and running npm init vortex-extension. This will automatically create a minimal project similar to the one described below. (Thanks to agc93 for this)
+Instead of copy & pasting these files you can create a scaffolding for an extension by creating an empty directory and running npm init vortex-extension. This will automatically create a minimal project similar to the one described below. (Thanks to [agc93](https://github.com/agc93) for this)
 
 ## Files
 
@@ -31,9 +31,9 @@ Instead of copy & pasting these files you can create a scaffolding for an extens
 
 If you’ve ever developed in Node.js you already know this. package.json contains meta information about a project, most notably scripts that are used to build it and dependencies, that is: foreign libraries required for your project. If you follow the structure we use for all our extensions you will always need at least the three packages referenced above:
 
-vortex-api contains the api your extension communicates with vortex through. You don’t actually need it as your extension will always be loaded by vortex and vortex provides its api to extensions directly. Having this module gives you proper syntax highlighting and code completion in IDEs (we use Visual Studio Code) and it will help with testing your extension outside vortex if you like.
-webpack will turn your project - no matter how many files and modules it consists of - into one single .js file so it can be easily distributed
-ts-loader is an extension for webpack allowing you to use typescript as an input.
+- vortex-api contains the api your extension communicates with vortex through. You don’t actually need it as your extension will always be loaded by vortex and vortex provides its api to extensions directly. Having this module gives you proper syntax highlighting and code completion in IDEs (we use [Visual Studio Code](https://code.visualstudio.com/)) and it will help with testing your extension outside vortex if you like.
+- webpack will turn your project - no matter how many files and modules it consists of - into one single .js file so it can be easily distributed
+- ts-loader is an extension for webpack allowing you to use typescript as an input.
 
 ### `tsconfig.json`
 

@@ -33,7 +33,7 @@ This is where it gets interesting. Every extension has to have a file named “i
 
 This function is passed a single parameter “context” which we will look at in more detail below. Context defines a bunch of functions that you can use to interact with the main application (Vortex). In this case all it does is register an action which will appear as a button (labeled “Greet” and with an eye icon “show”) in the top-right menu. When clicked it opens an alert dialog Greeting the user. Nice.
 
-If you prefer, you can write your extension in any programming language that gets translated to JavaScript, most of ours are written in TypeScript. These require a bit more setup but there is documentation and samples to help you with that: [Project Management](https://nexus-mods.github.io/vortex-api/2020/09/05/Project-Management.html)
+If you prefer, you can write your extension in any programming language that gets translated to JavaScript, most of ours are written in TypeScript. These require a bit more setup but there is documentation and samples to help you with that: [Project Management](LEGACY-General-Project-management)
 
 ## Installation
 
@@ -45,7 +45,7 @@ The init function will be called twice while Vortex starts up. This is because t
 
 ## The `context` object
 
-Reference: [IExtensionContext](https://nexus-mods.github.io/vortex-api/api/interfaces/types.iextensioncontext.html)
+~~Reference: IExtensionContext~~
 
 The context object is your window into Vortex and you will be using it a lot. During the init call however it is a bit magical and you should know about this: When you call a function on context during the init function that call is deferred until later, it has no immediate effect. It doesn’t even fail if the function you call doesn’t exist. Also you can add arbitrary functions to context, which allows other extensions to augment yours (We will have an example in a later tutorial).
 
@@ -83,10 +83,10 @@ This function is called once Vortex is fully started and only if your extension 
 
 ### API
 
-Reference: [IExtensionApi](https://nexus-mods.github.io/vortex-api/api/interfaces/types.iextensionapi.html)
+~~Reference: IExtensionApi~~
 
 This object contains functions you can use to get or change data in Vortex and to connect with other parts of it (including extensions). You will probably be using this a lot and it’s the part of context you care about after the init call. It’s safe to pass api around as a function parameter, save a reference, bind it to a function etc
 
 ## Further reading
 
-We suggest reading about [Packaging Extensions](https://nexus-mods.github.io/vortex-api/2020/09/01/Packaging-extensions.html) or [Project Management](https://nexus-mods.github.io/vortex-api/2020/09/05/Project-Management.html) next.
+We suggest reading about [Packaging Extensions](LEGACY-General-Packaging-extensions) or [Project Management](LEGACY-General-Project-management) next.
