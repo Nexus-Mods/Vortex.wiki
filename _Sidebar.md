@@ -74,3 +74,7 @@
 #### Harmony Patcher
 
 - [Vortex Harmony Mod Loader Mod Types](LEGACY-HarmonyPatcher-Vortex-Harmony-Mod-Loader-Mod-Types)
+
+#### Other
+
+- [API Events](/LEGACY-Other-API-Events.md)
