@@ -43,14 +43,14 @@
 - [Deployment Methods](MODDINGWIKI-Users-Deployment-Methods)
 - [Downloading from Nexus Mods](MODDINGWIKI-Users-Downloading-from-Nexus-Mods)
 - [Managing File Conflicts](MODDINGWIKI-Users-Managing-File-Conflicts)
-- Managing your Load Order
-- Managing Save Games
-- Setting up Profiles
-- Keyboard Shortcuts
-- How to create mod installers
-- External Changes
-- The Vortex Approach to Load Order
-- Moving Vortex to a new PC
+- [Managing your Load Order](MODDINGWIKI-Users-Managing-your-Load-Order)
+- [Managing Save Games](MODDINGWIKI-Users-Managing-Save-Games)
+- [Setting up Profiles](MODDINGWIKI-Users-Setting-up-Profiles)
+- [Keyboard Shortcuts](MODDINGWIKI-Users-Managing-Keyboard-Shortcuts)
+- [How to create mod installers](MODDINGWIKI-Users-How-to-create-mod-installers)
+- [External Changes](MODDINGWIKI-Users-Managing-External-Changes)
+- [The Vortex Approach to Load Order](MODDINGWIKI-Users-The-Vortex-Approach-to-Load-Order)
+- [Moving Vortex to a new PC](MODDINGWIKI-Users-Moving-Vortex-to-a-new-PC)
 
 #### User Interface
 
