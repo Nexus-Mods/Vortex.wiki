@@ -12,9 +12,8 @@ To download your preferred version, click the "Manual Download" button below it.
 
 Vortex will open automatically once it is ready to use. 
 
-> [!INFO]
+> [!NOTE]
 > If you do not wish to create a Nexus Mods account, Vortex can also be downloaded from [GitHub](https://github.com/Nexus-Mods/Vortex). 
-
 
 ## Logging in with my Nexus Mods account
 
@@ -32,7 +31,7 @@ Sometimes Vortex will be unable to connect to the authorisation service and will
 
 ## How to detect my games
 
-> [!INFO]
+> [!NOTE]
 > It is recommended that you run the games you want to mod at least once before trying to manage them with Vortex.
 
 Many of your installed games can be detected automatically by Vortex. This process uses the application IDs from the most popular game stores to determine where the games are installed. 

@@ -12,7 +12,6 @@ Please consult our knowledge base for an in-depth explanation for our reasoning 
 The short answer is that the code for Nexus Mod Manager is based on games that are now over 10 years old (Oblivion and Fallout 3) and, after numerous revisions, has become untenable, especially considering that the scope and standards for functionality we want to provide and add in the future have evolved massively in the meantime.
 
 Please consult our knowledge base for [vortex-approach-to-load-order](/en/vortex/users/vortex-approach-to-load-order)a more thorough answer to this question.
-
  
 
 ## Do I need LOOT/I want to use LOOT for sorting/Is there a difference between LOOT sorting and Vortex sorting?
