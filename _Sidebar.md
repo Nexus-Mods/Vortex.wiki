@@ -31,6 +31,79 @@
 - [How to upload an extension to Nexus](How-to-upload-an-extension-to-nexus)
 - [How to submit a game extension for review](How-to-submit-a-game-extension-for-review)
 
+## Outdated Documentation
+
+### Modding.Wiki (Users)
+
+- [Frequently Asked Questions](MODDINGWIKI-Users-FAQ)
+
+#### General
+
+- Getting Started
+- Deployment Methods
+- Downloading from Nexus Mods
+- Managing File Conflicts
+- Managing your Load Order
+- Managing Save Games
+- Setting up Profiles
+- Keyboard Shortcuts
+- How to create mod installers
+- External Changes
+- The Vortex Approach to Load Order
+- Moving Vortex to a new PC
+
+#### User Interface
+
+- Downloads section
+- Games section
+- Mods section
+ 
+#### Game Guides
+ 
+- Modding Skyrim Special Edition with Vortex
+- Modding Mount & Blade II: Bannerlord with Vortex
+- Modding Monster Hunter: World with Vortex
+- Modding The Witcher 3 with Vortex
+- Modding Baldur's Gate 3 with Vortex
+- Modding Stardew Valley with Vortex
+- Modding Valheim with Vortex
+
+#### Troubleshooting
+
+- Error Messages
+- Misconfigured Documents Folder
+- .NET 6 Install Issues
+- Downgrading Extensions
+- Command Line Parameters
+
+### Modding.Wiki (Developers)
+
+#### General
+
+- Getting Started
+- Creating a game extension (JavaScript)
+- Creating a theme
+- Game detection
+- Adding a main page
+- Adding a load order page
+- Building UI with Vortex and React
+- Packaging an extension
+
+#### Reference
+
+- API events
+- Icons
+- Styles
+
+#### Troubleshooting
+
+- Repairing an invalid FOMOD installer
+
+#### Other links
+
+- Additional Vortex documentation (GitHub)
+- Vortex repository (GitHub)
+
 ### Legacy
 
 #### General
