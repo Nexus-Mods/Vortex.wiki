@@ -39,7 +39,7 @@
 
 #### General
 
-- Getting Started
+- [Getting Started](MODDINGWIKI-Users-General-Getting-Started)
 - Deployment Methods
 - Downloading from Nexus Mods
 - Managing File Conflicts
