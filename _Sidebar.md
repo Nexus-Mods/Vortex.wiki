@@ -77,4 +77,4 @@
 
 #### Other
 
-- [API Events](/LEGACY-Other-API-Events.md)
+- [API Events](LEGACY-Other-API-Events.md)
