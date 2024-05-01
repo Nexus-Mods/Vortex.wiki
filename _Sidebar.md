@@ -40,9 +40,9 @@
 #### General
 
 - [Getting Started](MODDINGWIKI-Users-General-Getting-Started)
-- Deployment Methods
-- Downloading from Nexus Mods
-- Managing File Conflicts
+- [Deployment Methods](MODDINGWIKI-Users-Deployment-Methods)
+- [Downloading from Nexus Mods](MODDINGWIKI-Users-Downloading-from-Nexus-Mods)
+- [Managing File Conflicts](MODDINGWIKI-Users-Managing-File-Conflicts)
 - Managing your Load Order
 - Managing Save Games
 - Setting up Profiles

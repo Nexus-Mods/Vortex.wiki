@@ -201,8 +201,8 @@ Each setup is different and very hard to troubleshoot. We recommend finishing an
 ## Why is Vortex blurry?
 Vortex (and other Electron apps) may appear blurry, this is caused by the FXAA (Fast Approximate Anti-Aliasing) feature which is part of the Nvidia graphics software.
 
-![alt text](images/moddingwiki/image.png)
+![alt text](images/moddingwiki/image-0.png)
 
 You can turn off FXAA in the Nvidia Control Panel under 3D Settings.
 
-![alt text](images/moddingwiki/image-1.png)
+![alt text](images/moddingwiki/image-00.png)
