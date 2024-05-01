@@ -1,6 +1,7 @@
 ## Introduction
 
-**This functionality is deprecated, please use the BepInEx integration instead**
+> [!IMPORTANT]
+> This functionality is deprecated, please use the [BepInEx integration](LEGACY-Tutorial-BepInEx-Extensions-Usage) instead
 
 This project aims to enhance Vortex’s modding capabilities by implementing an API/Modding resource which mod authors can use to inject their C# code and assets into game assemblies. This is particularly useful when modding Unity3D games which do not provide their own Mods Loader/Management system.
 
