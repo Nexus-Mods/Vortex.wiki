@@ -6,13 +6,13 @@ Vortex extensions can import/require the “harmony-patcher” module as you do 
 
 The image below shows how to add the runPatcher function to your game extension. Please note we’re also defining a set of constants which we expect to use with the patcher, in this case we’re modding the “Untitled Goose Game”.
 
-![alt text](image-24.png)
+![alt text](images/legacy/image-24.png)
 
 ## `runPatcher()`
 
 The runPatcher function expects up to 8 arguments:
 
-![alt text](image-25.png)
+![alt text](images/legacy/image-25.png)
 
 - The extension’s folder (extensionPath: string)
 - Path to the game assembly’s file (dataPath: string)
@@ -26,7 +26,7 @@ The runPatcher function expects up to 8 arguments:
 - (Optional) Vortex’s In-Game Overlay component (VIGO) will deploy by default unless the game extension opts out (injectVIGO: boolean)
 - (Optional) (VIGO/Unity3D specific) - Some game assemblies we wish to patch might be located in a different directory from the UnityEngine libraries. In this case if we wish to build VIGO, the final argument allows us to tell the patcher where the UnityEngine libraries are located (This is primarily used by the harmonypatchermod mod type) (unityEngineDir: string)
 
-![alt text](image-26.png)
+![alt text](images/legacy/image-26.png)
 
 In the case of “Untitled Goose Game” (UGG) we call the runPatcher function during our extension’s setup step which will attempt to patch the game assembly every time UGG game mode is activated inside Vortex; this is fine as the patcher will identify whether the game has already been patched and will not re-inject if the patch is present.
 
@@ -38,13 +38,13 @@ If the game is created using the Unity3D game engine, there’s a very good chan
 
 ## `addLoadOrderPage()`
 
-![alt text](image-27.png)
+![alt text](images/legacy/image-27.png)
 
 If mod load ordering is required, the patcher module can register and create a load order page where game extension users can organize their mods. To use this simply import the function from the harmony-patcher module and call it immediately after registering the game extension.
 
-![alt text](image-28.png)
+![alt text](images/legacy/image-28.png)
 
-![alt text](image-29.png)
+![alt text](images/legacy/image-29.png)
 
 The function expects up to 7 arguments:
 
@@ -56,13 +56,13 @@ The function expects up to 7 arguments:
 - (optional) The filter functor allows the game extension to filter out unwanted mod entries entirely - for example we do not want to include mod entries of a certain mod type (harmonypatchermod mod type is ignored by default)
 - (optional) The callback functor is called whenever a change has been made to the load order itself - it allows game extensions to react to the change immediately. This is useful when the game extension needs to run game specific logic such as writing the new load order to a file. Please note: Currently the load_order.txt file (used by the Vortex mod loader) will be written to automatically upon any load order change - there is no need to do this yourself.
 
-![alt text](image-30.png)
+![alt text](images/legacy/image-30.png)
 
 The “Load order” tab will appear in the navigation panel alongside “Mods” as seen in the screenshot above. Clicking the tab will open the page.
 
 ## `raiseConsentDialog()`
 
-![alt text](image-31.png)
+![alt text](images/legacy/image-31.png)
 
 This function can be used to inform the user that his game assemblies require patching and ask him to give consent prior to allowing the patcher to execute. It expects two arguments:
 
@@ -72,9 +72,9 @@ This function can be used to inform the user that his game assemblies require pa
 
 The usage example below will ensure that the consent dialog appears before we even create the modding directory. Responding negatively to the consent dialog will not allow the user to proceed, and will deactivate the game extension.
 
-![alt text](image-32.png)
+![alt text](images/legacy/image-32.png)
 
-![alt text](image-33.png)
+![alt text](images/legacy/image-33.png)
 
 The reversal text depends on patch method.
 
@@ -82,8 +82,8 @@ The reversal text depends on patch method.
 
 A new patching mechanism has been added for Vortex 1.2.0 and above which will provide a simpler patching methodology. To use this method, a “harmonyPatchDetails” object needs to be defined when registering the game extension, providing the dataPath (path to game assembly), entry point, mods path and finally specifying whether VIGO is required.
 
-![alt text](image-34.png)
+![alt text](images/legacy/image-34.png)
 
 When using this method, the patch functions will be added/removed upon every deploy/purge event. Additionally, This will create a new “Vortex Harmony Mod” which will contain a patched copy of the original game assembly, alongside any other assemblies which are required by the patch inside Vortex’s staging folder. This ensures that the user has full control of the patch’s status as he is able to enable/disable this as he does with any mod.
 
-![alt text](image-35.png)
+![alt text](images/legacy/image-35.png)

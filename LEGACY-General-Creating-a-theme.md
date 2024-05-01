@@ -4,7 +4,7 @@ Vortex comes with the ability to customise its appearance to suit you. Whether y
 
 To get started, navigate to the “settings” section and select the “theme” tab.
 
-![alt text](image-13.png)
+![alt text](images/legacy/image-13.png)
 
 To make your first theme you want to clone the default, so you can start editing it. You will be asked for a name, this can be whatever you like.
 
@@ -12,7 +12,7 @@ Now you will have unlocked the options to change the text and colours of Vortex 
 
 ## Font Options
 
-![alt text](image-14.png)
+![alt text](images/legacy/image-14.png)
 
 | Option Name |	Elements changed |
 | --- | --- |
@@ -23,7 +23,7 @@ Now you will have unlocked the options to change the text and colours of Vortex 
 
 ## Colour Options
 
-![alt text](image-15.png)
+![alt text](images/legacy/image-15.png)
 
 | Option Name| 	Elements changed|
 | --- | --- |

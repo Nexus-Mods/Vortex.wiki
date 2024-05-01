@@ -92,7 +92,7 @@ Most commonly you’ll want to do something like “Requires Vortex >=1.2.0” t
 
 If you need to support two different ranges of versions (e.g. you have one version of your extension that works only with 1.1.x and one that works only with 1.2.x and newer) your extension can have two main files, one that says “Requires Vortex ~1.1.0” and the other saying “Requires Vortex >=1.2.0”.
 
-![alt text](image-8.png)
+![alt text](images/legacy/image-8.png)
 
 This is the only exception where you can have multiple main files for an extension and it will only work correctly if the version ranges you set are mutually exclusive.
 

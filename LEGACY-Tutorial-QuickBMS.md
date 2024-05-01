@@ -167,7 +167,7 @@ context.registerAction('mod-icons', 500, 'savegame', {}, 'Test QBMS Reimport', (
  });
 ```
 
-![alt text](image-50.png)
+![alt text](images/legacy/image-50.png)
 
 We’ve attached the extension code to this article, so if interested please get it below:
 

@@ -26,7 +26,7 @@ My extension is within an archive called `game-name-0.1.0.zip` and I send that t
 - Extract the `game-name-0.1.0.zip` archive into a folder
 - You'll end up with `%APPDATA%\Vortex\Plugins\game-name-0.1.0` that looks something like this inside
 
-![alt text](image-7.png)
+![alt text](images/image-7.png)
 
 Start Vortex and it will load the extension the same as if it was downloaded.
 

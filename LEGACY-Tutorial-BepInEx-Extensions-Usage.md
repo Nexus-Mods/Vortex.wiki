@@ -139,7 +139,7 @@ Given the scenario we described previously, we know that both 5.4.8.0 and 5.0.1.
 - modId: this can also be extracted from the mod’s url, it’s a numeric value that follows the “mods” segment - in this case it’s “115”
 - fileId: this one is a bit more complicated to deduce - you need to hover your mouse pointer over any of the download buttons so that your browser displays the target link at the bottom of the viewable content as seen in the snippet below. What we’re looking for is the id=”some_numeric_value” segment, in this particular case it’s “486” 
 
-![alt text](image-49.png)
+![alt text](images/legacy/image-49.png)
 
 We should now have everything we need to define a custom pack download - usage example:
 

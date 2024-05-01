@@ -56,7 +56,7 @@ Appropriate imagery can be found at a variety of sites, such as [SteamDB](https:
 
 | Good | Bad |
 |--|--|
-| ![alt text](image-4.png) | ![ ](image-6.png)|
+| ![alt text](images/image-4.png) | ![ ](images/image-6.png)|
 
 ### `index.js`
 

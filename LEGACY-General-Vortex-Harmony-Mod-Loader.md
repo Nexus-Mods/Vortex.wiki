@@ -2,7 +2,7 @@ Vortex’s mod loader has been developed to be easily extensible and hopefully c
 
 The mod loader functionality is executed by the game itself at runtime once the previously injected `VortexPatcher::Patch()` method is called by the game.
 
-![alt text](image-9.png)
+![alt text](images/legacy/image-9.png)
 
 As seen in the image above, the patcher method has been inserted inside the game’s `GameManager::Awake()` method. (The `RunUnityPatcher()` function is part of Vortex’s In-Game UI library which is added to Unity3D games)
 

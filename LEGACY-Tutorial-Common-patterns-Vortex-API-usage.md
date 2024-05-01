@@ -45,7 +45,7 @@ More on the init function in our Creating a game extension guide
 
 The resulting dialog will appear on Vortex startup as we’re displaying it inside the `context.once()` function 
 
-![alt text](image-36.png)
+![alt text](images/legacy/image-36.png)
 
 As mentioned some games may require a mod loader or a mod library for mods to be loaded into the game correctly. It’s common practice to inform the users of any such dependencies during the game registration’s setup stage. We’ve already covered the basics required to do this in the above dialog, we simply need to modify the code a bit.
 
@@ -154,7 +154,7 @@ api.showDialog('question', 'Authentication Required, {
 
 A simple example of this functionality is used in the Steam file downloader extension. image
 
-![alt text](image-37.png)
+![alt text](images/legacy/image-37.png)
 
 ## 7Zip module usage
 

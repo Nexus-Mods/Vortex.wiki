@@ -8,7 +8,7 @@ Since we’re going to use JavaScript/TypeScript when writing the extension, it�
 
 Fortunately, VS Code has an ESLint Extension which will highlight any issues in real-time - Open VS Code and go to its extensions browser (“CTRL + SHIFT + X” is the quickest method to do that) and search for Microsoft’s ESLint extension and click “Install”. Feel free to close VS Code while we deal with the other dependencies.
 
-![alt text](image-10.png)
+![alt text](images/legacy/image-10.png)
 
 ## NodeJS
 
@@ -26,11 +26,11 @@ Finally, we will need “Git”, which can be found here: https://git-scm.com/do
 
 At this point, your development environment should be set up to write basic JS/TS extensions for Vortex, Let’s download the sample extension. 
 
-![alt text](image-11.png)
+![alt text](images/legacy/image-11.png)
 
 Choose a convenient location (e.g. `C:\Projects`),  open a Powershell window and type git clone https://github.com/nexus-mods/sample-extension.git this will create a folder inside of your chosen location called “sample-extension”, open this folder with VS Code either through the context menu if you enabled that option when you installed Code, or simply use the terminal to go to that directory and type code .
 
-![alt text](image-12.png)
+![alt text](images/legacy/image-12.png)
 
 The sample extension has a few dependencies of its own; to install these simply browse to the sample extension’s folder, open a terminal window and type `yarn install`.
 
