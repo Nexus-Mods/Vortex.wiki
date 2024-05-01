@@ -36,7 +36,7 @@
 > [!WARNING]
 > This documentation has not been checked and most probably out of date
 
-### Modding.Wiki (Users)
+### Modding.wiki (Users)
 
 - [Frequently Asked Questions](MODDINGWIKI-Users-FAQ)
 
@@ -63,23 +63,23 @@
  
 #### Game Guides
  
-- Modding Skyrim Special Edition with Vortex
-- Modding Mount & Blade II: Bannerlord with Vortex
-- Modding Monster Hunter: World with Vortex
-- Modding The Witcher 3 with Vortex
-- Modding Baldur's Gate 3 with Vortex
-- Modding Stardew Valley with Vortex
-- Modding Valheim with Vortex
+- [Modding Skyrim Special Edition with Vortex](MODDINGWIKI-Users-GameGuides-Modding-Skyrim-Special-Edition-with-Vortex)
+- [Modding Mount & Blade II: Bannerlord with Vortex](MODDINGWIKI-Users-GameGuides-Modding-Mount-&-Blade-II-Bannerlord-with-Vortex)
+- [Modding Monster Hunter: World with Vortex](MODDINGWIKI-Users-GameGuides-Modding-Monster-Hunter-World-with-Vortex)
+- [Modding The Witcher 3 with Vortex](MODDINGWIKI-Users-GameGuides-Modding-The-Witcher-3-with-Vortex)
+- [Modding Baldur's Gate 3 with Vortex](MODDINGWIKI-Users-GameGuides-Modding-Baldur's-Gate-3-with-Vortex)
+- [Modding Stardew Valley with Vortex](MODDINGWIKI-Users-GameGuides-Modding-Stardew-Valley-with-Vortex)
+- [Modding Valheim with Vortex](MODDINGWIKI-Users-GameGuides-Modding-Valheim-with-Vortex)
 
 #### Troubleshooting
 
-- Error Messages
-- Misconfigured Documents Folder
-- .NET 6 Install Issues
-- Downgrading Extensions
-- Command Line Parameters
+- [Error Messages](MODDINGWIKI-Users-Troubleshooting-Error-Messages)
+- [Misconfigured Documents Folder](MODDINGWIKI-Users-Troubleshooting-Misconfigured-Documents-Folder)
+- [.NET 6 Install Issues](MODDINGWIKI-Users-Troubleshooting-NET-6-Install-Issues)
+- [Downgrading Extensions](MODDINGWIKI-Users-Troubleshooting-Downgrading-Extensions)
+- [Command Line Parameters](MODDINGWIKI-Users-Troubleshooting-Command-Line-Parameters)
 
-### Modding.Wiki (Developers)
+### Modding.wiki (Developers)
 
 #### General
 
