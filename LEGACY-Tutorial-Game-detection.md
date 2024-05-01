@@ -281,7 +281,7 @@ context.registerGame({
 
 ### Getting the ID from the registry
 
-> Due to the way Windows Store games are managed by your system, if you can’t enable modding through the Xbox app, you may not be able to install mods correctly. Much of this section is taken from the research by the Wryebash team found here.
+> Due to the way Windows Store games are managed by your system, if you can’t enable modding through the Xbox app, you may not be able to install mods correctly. Much of this section is taken from the research by the Wryebash team found [here](https://github.com/wrye-bash/wrye-bash/wiki/).
 
 An alternative way to find the game ID is to use a tool like the Windows Registry Editor to dive into the registry keys for the Xbox app. Each game is considered a “package” as far as this data structure is concerned, so we’ll be using that term to refer to a game in this section.
 
@@ -305,7 +305,7 @@ Finally, to get the mutable location, you’ll need to use the index at look at 
 
 The registry key for the game mutable location shown in Registry Editor
 
-Generally, this will point to the location discussed in Extract the ID from the appmanifest.xml above.
+Generally, this will point to the location discussed in [Extract the ID from the appmanifest.xml](#extract-the-id-from-the-appmanifestxml) above.
 
 ## Ubisoft Connect (UPlay)
 

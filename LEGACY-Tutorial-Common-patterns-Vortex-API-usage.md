@@ -1,14 +1,12 @@
 ## Contents
 
-- Vortex Dialog System
-- 7Zip Utility Feature
-- Nexus API
+- [Vortex Dialog System](#querying-the-user-for-input-through-the-vortex-api-dialog-system)
+- [7Zip Utility Feature](#7zip-module-usage)
+- [Nexus API](#using-the-nexus-api)
 
 The modding requirements of games can differ substantially, and therefore the logic behind the Vortex game extensions themselves will differ from extension to extension. There are however some common requirements, e.g. asking the user to install a mod loader/mod library on which other mods may be dependent. This document aims to demonstrate and explain certain Vortex API utility functions which may help 3rd party developers enhance their game extensions to improve user experience and/or cater to commonly encountered issues during development.
 
-This guide assumes that its reader has followed the Creating a game extension guide and at the very least knows how to register a game extension and a custom installer.
-
-_
+This guide assumes that its reader has followed the [Creating a game extension](LEGACY-General-Creating-a-game-extension) guide and at the very least knows how to register a game extension and a custom installer.
 
 ## Querying the user for input through the Vortex API dialog system
 
@@ -41,7 +39,7 @@ function init(context) {
 
 > Note that the ‘3’ button has the default attribute set to true - this means that the dialog will choose the ‘3’ action/button if the user presses his ‘Enter’ key - this is an optional property, not providing a default action will ignore user key presses.
 
-More on the init function in our Creating a game extension guide
+More on the init function in our [Creating a game extension](LEGACY-General-Creating-a-game-extension) guide
 
 The resulting dialog will appear on Vortex startup as we’re displaying it inside the `context.once()` function 
 
@@ -103,7 +101,7 @@ So far we’ve been displaying basic text to the user, in some cases, this may n
 | --- | ---|
 | text	| This is what we’ve used so far - it will display regular wrapped text, the text is not selectable, scrollable, and does not maintain any kind of predefined line breaks - this is useful for very basic informational dialogs|
 |message	|Regular text placed inside a textbox that is scrollable and selectable - whether the text wraps is determined by the options.wrap property (more on dialog options further down)|
-|bbcode	|BBCode is a lightweight markup language, used primarily on forums - it’s used to format the text that is displayed to the user. More on how to use BBCode here|
+|bbcode	|BBCode is a lightweight markup language, used primarily on forums - it’s used to format the text that is displayed to the user. More on how to use BBCode [here](https://www.phpbb.com/community/help/bbcode) |
 |checkboxes	| An input type that will allow the user to “check/tick” certain functionality to select something (e.g. select which mod files to install) the user can check/tick multiple checkboxes |
 | choices	| (AKA Radioboxes) Similar to checkboxes, but only one box/circle can be selected at one time |
 | input	| Can be used to display one or more input boxes for the user to type information in. |

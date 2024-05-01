@@ -1,7 +1,7 @@
 QuickBMS Tutorial
 Please note: this tutorial uses components which have been introduced in Vortex 1.4.X; previous Vortex versions are using the deprecated event based API and therefore it’s highly advisable to update to the latest version before attempting to go through this tutorial.
 
-QuickBMS is an extractor engine created by Luigi Auriemma which can be used to extract, list, create or re-pack files through simple textual instructions. The extractor is capable of decompressing and decrypting files - for more information about this tool please see visit [QBMS’s home page](https://aluigi.altervista.org/quickbms.htm) - for more information about what the Vortex QBMS integration offers and a full list of available operations please read this article
+QuickBMS is an extractor engine created by Luigi Auriemma which can be used to extract, list, create or re-pack files through simple textual instructions. The extractor is capable of decompressing and decrypting files - for more information about this tool please see visit [QBMS’s home page](https://aluigi.altervista.org/quickbms.htm) - for more information about what the Vortex QBMS integration offers and a full list of available operations please read [this article](https://github.com/Nexus-Mods/vortex-api/issues/19).
 
 The aim of this document is to present a simple use case where QBMS can be used to identify whether a .ZIP archive contains a specific image file and replace it with a different image (without extracting); this use case is intentionally simplistic and can obviously be done manually, but the same concept can be applied to game specific archives which do not have publicly available tools to extract or create them; additionally, in some cases these archives can be tens of GB in size - it seems a bit silly to manually extract large archives just to replace 1 file - this is where QBMS shines as it’s able to extract and replace specific files from archives without having to extract the entire archive beforehand.
 
@@ -18,7 +18,7 @@ Generally QBMS operations offered by the Vortex API expect a minimum of 3 argume
 
 Our setup consists of:
 
-- A freshly created Vortex extension placed inside our “%appdata%/Vortex/plugins/qbmsTut” folder (as explained in this wiki section) qbmsTut will be our working directory and will hold all our files.
+- A freshly created Vortex extension placed inside our “%appdata%/Vortex/plugins/qbmsTut” folder (as explained in this [wiki section](https://wiki.nexusmods.com/index.php/Creating_a_game_extension_for_Vortex#Creating_your_extension)) qbmsTut will be our working directory and will hold all our files.
 - A zip file we created - “tutorial.zip” which contains a readme and an image file. %appdata%/Vortex/plugins/qbmsTut/tutorial.zip -> image.png -> readme.txt
 - A folder (%appdata%/Vortex/plugins/qbmsTut/opPath) containing the image file we want to insert into the archive (and nothing else) the image is also named “image.png”; during the re-import/replace process QBMS will pick up the contents of the folder and attempt to replace archive files with any files with matching names inside the folder.
 

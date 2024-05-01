@@ -32,7 +32,7 @@ In the case of “Untitled Goose Game” (UGG) we call the runPatcher function d
 
 Choosing an entry-point for your game extension may be tricky and will differ between games but here are a few guidelines:
 
-Most game developers usually follow the singleton design pattern for things like Game Managers, Audio Managers, Animation Managers or even UI Managers; the primary aim is to find a class/object which is instantiated once at the beginning of the game, and hopefully persists throughout the game’s life cycle; that being said, avoid choosing methods which are invoked more than once - the patch call should only execute once.
+Most game developers usually follow the [singleton design pattern](https://en.wikipedia.org/wiki/Singleton_pattern) for things like Game Managers, Audio Managers, Animation Managers or even UI Managers; the primary aim is to find a class/object which is instantiated once at the beginning of the game, and hopefully persists throughout the game’s life cycle; that being said, avoid choosing methods which are invoked more than once - the patch call should only execute once.
 
 If the game is created using the Unity3D game engine, there’s a very good chance that the singletons are MonoBehaviour derived which means that the “Awake” and “Start” functions are perfect to inject the patch into.
 

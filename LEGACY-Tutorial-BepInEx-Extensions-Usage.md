@@ -2,7 +2,7 @@
 
 The BepInEx library is a modding framework for .NET, Unity Mono, IL2CPP games; It has been gaining increased popularity in recent years due to its relative ease of use and extended library of tools made available to mod authors - games like Valheim, Risk of Rain II, Streets of Rogue, Subnautica and many others require it for most of their mods to function.
 
-This document expects the game extension developer to understand Vortex’s basic concepts such as modTypes and custom installers, and to have read the Creating a game extension for Vortex tutorial on our wiki - Creating a game extension for Vortex As this guide will not explain how to add automatic game discovery, or how to register the game using the context object.
+This document expects the game extension developer to understand Vortex’s basic concepts such as modTypes and custom installers, and to have read the [Creating a game extension](LEGACY-General-Creating-a-game-extension) for Vortex tutorial on our wiki as this guide will not explain how to add automatic game discovery, or how to register the game using the context object.
 
 Vortex’s BepInEx extension was developed to provide game extension developers with a quick and easy method to ensure their users have the latest version of the BepInEx package of choice, automatically downloaded and installed (configurable) with the appropriate Unity Doorstop configuration whenever the user activates the game extension or deploys his mods - thus reducing risks of user error.
 
