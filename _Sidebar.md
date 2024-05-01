@@ -33,6 +33,9 @@
 
 ## Outdated Documentation
 
+> [!WARNING]
+> This documentation has not been checked and most probably out of date
+
 ### Modding.Wiki (Users)
 
 - [Frequently Asked Questions](MODDINGWIKI-Users-FAQ)
@@ -40,23 +43,23 @@
 #### General
 
 - [Getting Started](MODDINGWIKI-Users-General-Getting-Started)
-- [Deployment Methods](MODDINGWIKI-Users-Deployment-Methods)
-- [Downloading from Nexus Mods](MODDINGWIKI-Users-Downloading-from-Nexus-Mods)
-- [Managing File Conflicts](MODDINGWIKI-Users-Managing-File-Conflicts)
-- [Managing your Load Order](MODDINGWIKI-Users-Managing-your-Load-Order)
-- [Managing Save Games](MODDINGWIKI-Users-Managing-Save-Games)
-- [Setting up Profiles](MODDINGWIKI-Users-Setting-up-Profiles)
-- [Keyboard Shortcuts](MODDINGWIKI-Users-Managing-Keyboard-Shortcuts)
-- [How to create mod installers](MODDINGWIKI-Users-How-to-create-mod-installers)
-- [External Changes](MODDINGWIKI-Users-Managing-External-Changes)
-- [The Vortex Approach to Load Order](MODDINGWIKI-Users-The-Vortex-Approach-to-Load-Order)
-- [Moving Vortex to a new PC](MODDINGWIKI-Users-Moving-Vortex-to-a-new-PC)
+- [Deployment Methods](MODDINGWIKI-Users-General-Deployment-Methods)
+- [Downloading from Nexus Mods](MODDINGWIKI-Users-General-Downloading-from-Nexus-Mods)
+- [Managing File Conflicts](MODDINGWIKI-Users-General-Managing-File-Conflicts)
+- [Managing your Load Order](MODDINGWIKI-Users-General-Managing-your-Load-Order)
+- [Managing Save Games](MODDINGWIKI-Users-General-Managing-Save-Games)
+- [Setting up Profiles](MODDINGWIKI-Users-General-Setting-up-Profiles)
+- [Keyboard Shortcuts](MODDINGWIKI-Users-General-Managing-Keyboard-Shortcuts)
+- [How to create mod installers](MODDINGWIKI-Users-General-How-to-create-mod-installers)
+- [External Changes](MODDINGWIKI-Users-General-Managing-External-Changes)
+- [The Vortex Approach to Load Order](MODDINGWIKI-Users-General-The-Vortex-Approach-to-Load-Order)
+- [Moving Vortex to a new PC](MODDINGWIKI-Users-General-Moving-Vortex-to-a-new-PC)
 
 #### User Interface
 
-- Downloads section
-- Games section
-- Mods section
+- [Downloads section](MODDINGWIKI-Users-UI-Downloads-section)
+- [Games section](MODDINGWIKI-Users-UI-Games-section)
+- [Mods section](MODDINGWIKI-Users-UI-Mods-section)
  
 #### Game Guides
  
