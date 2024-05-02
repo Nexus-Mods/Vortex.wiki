@@ -100,7 +100,7 @@
 
 #### Troubleshooting
 
-- [Repairing an invalid FOMOD installer]
+- [Repairing an invalid FOMOD installer](MODDINGWIKI-Developers-Troubleshooting-Repairing-an-invalid-FOMOD-installer)
 
 #### Other links
 
