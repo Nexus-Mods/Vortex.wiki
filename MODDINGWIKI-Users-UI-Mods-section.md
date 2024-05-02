@@ -2,9 +2,9 @@
 
 The Mods section is the very core of the Vortex. It allows you to view, manage and filter your installed mods. This section is highly extensible so different games may include more or less functionality. In this article, we will cover all the basic features and a few common game-specific options. 
 
-![alt text](image-62.png)
+![alt text](images/moddingwiki/image-62.png)
 
-![alt text](image-63.png)
+![alt text](images/moddingwiki/image-63.png)
 
 This section can be broken down into several easy to use components, a brief summary of the labelled features has been included below.
 
@@ -22,7 +22,7 @@ The toolbar shown in the Mods section contains some of the high-level controls u
 
 ### Global options
 
-![alt text](image-64.png)
+![alt text](images/moddingwiki/image-64.png)
 
 -   **Install From File:** Opens a file selection dialogue that allows you to import mod archives into Vortex.
 -   **Check for Updates:** Checks all your installed mods for updates.
@@ -62,20 +62,20 @@ The mods table uses a combination of icons across different columns to relay inf
 
 | Icon | Tooltip | Column | Details |
 | --- | --- | --- | --- |
-| ![alt text](image-65.png) | Mod can be updated (Current version X.Y.Z) | Version | This mod has an update available that can be installed automatically. Clicking the icon will download the latest version into Vortex. |
-| ![alt text](image-66.png) | Mod can be updated (but you will have to pick the file yourself) | Version | This mod has an update available but you must select the latest file from the download page. This can occur when a mod has no clear update chain or is not sourced from Nexus Mods. Clicking the icon will open the download page. |
-| ![alt text](image-67.png) | Changelog | Version | This mod has an update available and the author has provided a changelog. Click the icon to reveal the changelog. |
-| ![alt text](image-68.png)| Undecided | Endorsed | This mod is from Nexus Mods and you have not yet rated it. |
-| ![alt text](image-69.png) | Endorsed | Endorsed | This mod is from Nexus Mods and you have endorsed it. |
-| ![alt text](image-70.png) | Abstained | Endorsed | This mod is from Nexus Mods and you have un-endorsed it. |
-| ![alt text](image-71.png) | Mod Tracked | Tracking | This mod is from Nexus Mods and you are not tracking it. |
-| ![alt text](image-72.png) | Mod Tracked | Tracking | This mod is from Nexus Mods and you are tracking it. |
-| ![alt text](image-73.png) | Drag to another mod to define dependency | Dependencies | This indicates that this mod has no rules or dependencies set up between it and other mods. Click and drag this icon to the same icon on another mod to create a rule. |
-| ![alt text](image-74.png) | Drag to another mod to define dependency | Dependencies | This indicates that this mod has rules and/or dependencies set up. Click to show the dependencies. |
-| ![alt text](image-75.png) | Drag to another mod to define dependency | Dependencies | This indicates that this mod has dependencies set up but they are unfulfilled. Click to show the dependencies. |
-| ![alt text](image-76.png) | Conflicts with Mod XY | Dependencies | This indicates that this mod has unsolved conflicts with other mods that are installed. Click the icon to resolve them. |
-| ![alt text](image-77.png) | Conflicts with Mod XY | Dependencies | Indicates that this mod conflicts with other installed mods but you have set rules to resolve them. |
-| ![alt text](image-78.png) | This mod has files override the install order | Dependencies | This indicates that per-file rules have been set up for this mod which means some assets will load differently to the install order. |
+| ![alt text](images/moddingwiki/image-65.png) | Mod can be updated (Current version X.Y.Z) | Version | This mod has an update available that can be installed automatically. Clicking the icon will download the latest version into Vortex. |
+| ![alt text](images/moddingwiki/image-66.png) | Mod can be updated (but you will have to pick the file yourself) | Version | This mod has an update available but you must select the latest file from the download page. This can occur when a mod has no clear update chain or is not sourced from Nexus Mods. Clicking the icon will open the download page. |
+| ![alt text](images/moddingwiki/image-67.png) | Changelog | Version | This mod has an update available and the author has provided a changelog. Click the icon to reveal the changelog. |
+| ![alt text](images/moddingwiki/image-68.png)| Undecided | Endorsed | This mod is from Nexus Mods and you have not yet rated it. |
+| ![alt text](images/moddingwiki/image-69.png) | Endorsed | Endorsed | This mod is from Nexus Mods and you have endorsed it. |
+| ![alt text](images/moddingwiki/image-70.png) | Abstained | Endorsed | This mod is from Nexus Mods and you have un-endorsed it. |
+| ![alt text](images/moddingwiki/image-71.png) | Mod Tracked | Tracking | This mod is from Nexus Mods and you are not tracking it. |
+| ![alt text](images/moddingwiki/image-72.png) | Mod Tracked | Tracking | This mod is from Nexus Mods and you are tracking it. |
+| ![alt text](images/moddingwiki/image-73.png) | Drag to another mod to define dependency | Dependencies | This indicates that this mod has no rules or dependencies set up between it and other mods. Click and drag this icon to the same icon on another mod to create a rule. |
+| ![alt text](images/moddingwiki/image-74.png) | Drag to another mod to define dependency | Dependencies | This indicates that this mod has rules and/or dependencies set up. Click to show the dependencies. |
+| ![alt text](images/moddingwiki/image-75.png) | Drag to another mod to define dependency | Dependencies | This indicates that this mod has dependencies set up but they are unfulfilled. Click to show the dependencies. |
+| ![alt text](images/moddingwiki/image-76.png) | Conflicts with Mod XY | Dependencies | This indicates that this mod has unsolved conflicts with other mods that are installed. Click the icon to resolve them. |
+| ![alt text](images/moddingwiki/image-77.png) | Conflicts with Mod XY | Dependencies | Indicates that this mod conflicts with other installed mods but you have set rules to resolve them. |
+| ![alt text](images/moddingwiki/image-78.png) | This mod has files override the install order | Dependencies | This indicates that per-file rules have been set up for this mod which means some assets will load differently to the install order. |
 
 ## Info Panel
 

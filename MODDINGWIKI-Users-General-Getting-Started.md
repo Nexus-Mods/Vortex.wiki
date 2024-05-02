@@ -4,7 +4,7 @@ To get the most out of Vortex we recommend you [create a free Nexus Mods account
 
 You can find Vortex by visiting the [download page](https://www.nexusmods.com/site/mods/1?tab=files) at the Nexus Mods website. Here you'll be offer two slightly different builds, the one-click installer and the custom installer.
 
-![alt text](image-5.png)
+![alt text](images/moddingwiki/image-5.png)
 
 Vortex itself takes up very little space on your hard drive, so we generally recommend the one-click installer. All the "heavy" parts of your mod management experience can be redirect to external drives if space on your `C:\` is limited. 
 
@@ -21,11 +21,11 @@ You can start using Vortex without logging in. Vortex will be able to detected y
 
 If you are planning to use mods from Nexus Mods, you can log in by clicking the "Log In or Register" button at the top of the toolbar or by clicking the blank avatar in the top-right of the screen. 
 
-![alt text](image-3.png)
+![alt text](images/moddingwiki/image-3.png)
 
 In the window that appears click the "Log In On Website" button to open the authorisation page. 
 
-![alt text](image-4.png)
+![alt text](images/moddingwiki/image-4.png)
 
 Sometimes Vortex will be unable to connect to the authorisation service and will present a fallback. If you are seeing error and you're not sure how to fix them, please see the [Troubleshooting Guide](/en/vortex/users/troubleshooting#login-issues).
 

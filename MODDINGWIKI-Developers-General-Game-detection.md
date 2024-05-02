@@ -52,7 +52,7 @@ You can also find the app ID for the installed version of the game inside the `.
 ## GOG
 Similarly to Steam, GOG games have numerical IDs. You can usually find this information by using [GOG DB](https://www.gogdb.org), however, if you have the game installed the ID can also be extracted from the registry as one of the keys found under `HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\GOG.com\Games`. 
 
-![alt text](image-135.png)
+![alt text](images/moddingwiki/image-135.png)
 
 Your can use the same registry path to identify the install location. The numerical key will have a `PATH`	attribute containing the folder path you require. 
 
@@ -60,10 +60,10 @@ Your can use the same registry path to identify the install location. The numeri
 At the time of writing, there is no centralised database for game codenames used by the Epic Games Store. If you do not own the game on Epic, you'll usually need to find someone who does to properly identify it. However, in some cases the ID can be approximated by inspecting the network requests used by the webpage view of the store page for your desired game. 
 
 To find the ID for an installed game, first open the menu under the game tile.
-![alt text](image-136.png)
+![alt text](images/moddingwiki/image-136.png)
 
 Then create a new shortcut. This will add an icon to your desktop.
-![alt text](image-137.png)
+![alt text](images/moddingwiki/image-137.png)
 
 Right click the icon and select "Properties". Under the "URL" field you will find the app codename with in open command for the Epic Games Launcher. In this example, the codename is `Stellula`. 
 
@@ -79,7 +79,7 @@ com.epicgames.launcher://apps/be886d9db65047a89b24cd4317695f18%3A5729e4a7132e4e0
 > Some Epic games will have a different shortcut which includes the `CatalogNamespace` and `CatalogItemId` for the game. These are usually separated with an URL-encoded semi-colon (`:` encoded as `%3A`). In this case, you should refer to the manifests (explained below) for the correct app ID. 
 
 
-![alt text](image-138.png)
+![alt text](images/moddingwiki/image-138.png)
 
 Once you know the game ID, you'll be able to find the installation path front the Epic Games launcher manifests. To find where these are stored, you can check the `AppDataPath` key under `HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Epic Games\EpicGamesLauncher` in the registry. 
 
@@ -230,19 +230,19 @@ Each Windows Store ID is made up of the publisher ID and the app ID which should
 
 The sub-key inside each of these package keys will correspond with a different build of the game. 
 
-![alt text](image-139.png)
+![alt text](images/moddingwiki/image-139.png)
 
 #### Find the package index
 
 Now we have the full package name, we need to find it's "mutable location" but to get that, we first need to find it's index. You can find this as a sub key under the full package name at `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\AppModel\StateRepository\Cache\Package\Index\PackageFullName\{full_name}`.
 
-![alt text](image-140.png)
+![alt text](images/moddingwiki/image-140.png)
 
 #### Find the mutable location
 
 Finally, to get the mutable location, you'll need to use the index at look at `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\AppModel\StateRepository\Cache\Package\Data\{index}\MutableLocation`
 
-![alt text](image-141.png)
+![alt text](images/moddingwiki/image-141.png)
 
 Generally, this will point to the location discussed in [Extract the ID from the appmanifest.xml](#extract-the-id-from-the-appmanifestxml) above.
 
@@ -250,11 +250,11 @@ Generally, this will point to the location discussed in [Extract the ID from the
 Games from Ubisoft Connect can be identified from the system registry, similar to Xbox games. 
 
 The installation path for each game can be found under the keys for each installed game at `HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Ubisoft\Launcher\Installs`. Each numerical ID here is the ID of the game in question. You can work out which is which by the `InstallDir` subkey. In the example below, the game ID of Rayman Origins is `80`. 
-![alt text](image-142.png)
+![alt text](images/moddingwiki/image-142.png)
 
 For whatever reason, the install location does not include the game name. This can be found at `HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\UPlay Install {id}` under the `DisplayName` subkey.
 
-![alt text](image-143.png)
+![alt text](images/moddingwiki/image-143.png)
 
 > [!NOTE]
 > Note that it doesn't seem to be possible to get the executable name for the game programatically. 
@@ -270,7 +270,7 @@ There are several tables and manifest files dotted around which include useful i
 
 In this example we have the game "Blue Fire" installed via Amazon Games. 
 
-![alt text](image-144.png)
+![alt text](images/moddingwiki/image-144.png)
 
 As you can see in the image above, the ID for this game is `amzn1.adg.product.0d364464-032c-40c9-a6da-c633a53e3374` and the install directory is `C:\Amazon Games\Library\Blue Fire`.
 

@@ -3,7 +3,7 @@ Extensions are a module of Vortex that controls specific functionality including
 ## Extension type
 Before rolling back an extension it's important to understand if the extension is part of Vortex itself (i.e. a "core" extension), an update to a core extension or an extension extension that has been downloaded separately. 
 
-![alt text](image-109.png)
+![alt text](images/moddingwiki/image-109.png)
 
 ### Identifying third party or external extensions
 External extensions are usually downloaded after installing Vortex itself. This can be achieved both inside the app or from the Nexus Mods website. These extensions can be found in the "Extensions" tab and will have a "Remove" button in the "Actions" column. In the screenshot above, Starfield is an external extension.

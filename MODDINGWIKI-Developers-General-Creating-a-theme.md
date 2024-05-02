@@ -3,14 +3,14 @@ Vortex comes with the ability to customise its appearance to suit you. Whether y
 ## Getting Started
 To get started, navigate to the “settings” section and select the “theme” tab.
 
-![alt text](image-132.png)
+![alt text](images/moddingwiki/image-132.png)
 
 To make your first theme you want to clone the default, so you can start editing it. You will be asked for a name, this can be whatever you like.
 
 Now you will have unlocked the options to change the text and colours of Vortex for your new theme. The options presented to you will have the following effect on the style.
 
 ## Font Options
-![alt text](image-133.png)
+![alt text](images/moddingwiki/image-133.png)
 
 | Option Name |	Elements changed |
 | --- | --- |
@@ -21,7 +21,7 @@ Now you will have unlocked the options to change the text and colours of Vortex 
 
 
 ## Colour Options
-![alt text](image-134.png)
+![alt text](images/moddingwiki/image-134.png)
 
 | Option Name	| Elements changed 
 | --- | --- |

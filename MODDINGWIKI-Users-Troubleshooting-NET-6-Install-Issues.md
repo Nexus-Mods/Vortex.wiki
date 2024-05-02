@@ -1,8 +1,8 @@
 In Vortex 1.6.0 and above, the user must have .NET 6.0.0 or higher installed for the app to work correctly. If .NET is missing or incorrectly configured, Vortex will present a pop-up offering to download and install the framework to fix the problem automatically.
 
-![alt text](image-110.png)
+![alt text](images/moddingwiki/image-110.png)
 
-![alt text](image-111.png)
+![alt text](images/moddingwiki/image-111.png)
 
 In the event that this automated solution doesn't work, it means that something in the user's configuration has been modified from the expected defaults and manual intervention is required. 
 

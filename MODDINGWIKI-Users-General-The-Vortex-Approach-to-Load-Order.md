@@ -40,7 +40,7 @@ To accomplish that with drag and drop, we would drag “Example Plugin 2.esp” 
 
 In the rare case that Vortex/LOOT will not automatically sort a plugin correctly, we would simply create a custom rule to override LOOT like in the example below.
 
-![alt text](image-56.png)
+![alt text](images/moddingwiki/image-56.png)
 
 And that’s it. This custom rule will ensure that “Example Plugin 2.esp” will be loaded after “Example Plugin 1.esp”. Whenever your plugins are sorted now, this rule will hold. It does not mean that both plugins will necessarily stay together (which is not needed) or that they won’t move in relation to other plugins (which is technically irrelevant), but it will ensure the correct load order relationship between those two plugins.
 

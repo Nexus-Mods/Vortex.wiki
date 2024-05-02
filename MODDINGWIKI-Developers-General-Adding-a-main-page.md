@@ -4,7 +4,7 @@ A main page is a view in the main content area of Vortex. These pages can be cre
 
 This pages can be for all of Vortex or for a specific extension, this is determined by the `visible` property in the options object when you are registering the main page.
 
-![alt text](image-145.png)
+![alt text](images/moddingwiki/image-145.png)
 
 ## Registering
 

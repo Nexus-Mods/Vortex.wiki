@@ -1,7 +1,7 @@
 ## Overview
 The Games section will list your managed and supported games. It can be opened at any time from the "Games" option in the main navigation or by pressing <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>G</kbd>. 
 
-![alt text](image-59.png)
+![alt text](images/moddingwiki/image-59.png)
 
 The Games section in Vortex consists of several easy to use components, a brief summary of the labelled features has been included below.
 
@@ -17,7 +17,7 @@ The Games section in Vortex consists of several easy to use components, a brief 
 ### Game management menu
 Clicking the menu icon on the game tile will open the management menu. The options shown here will vary slightly depending on if the game is managed or unmanaged.
 
-![alt text](image-60.png)
+![alt text](images/moddingwiki/image-60.png)
 
 
 | Item | Description |
@@ -33,7 +33,7 @@ Clicking the menu icon on the game tile will open the management menu. The optio
 ## Finding a game
 The quickest way to find a game is to use the search box. If you're having trouble finding it, be sure to try variations of the game title (e.g. GTA 5, GTAV, Grand Theft Auto V). Once you have located your game, click on the artwork to start managing it.
 
-![alt text](image-61.png)
+![alt text](images/moddingwiki/image-61.png)
 
 When clicked, Vortex will run a quick scan of your system and attempt to find the game automatically. This will check the game you're managing against a list of installed titles from Steam, Epic Games, GOG, Origin or other supported game stores. 
 

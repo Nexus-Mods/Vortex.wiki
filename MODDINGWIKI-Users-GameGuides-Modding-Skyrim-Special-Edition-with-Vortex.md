@@ -4,15 +4,15 @@ This guide will walk newcomers to modding through the steps necessary to find, d
 
 Go to NexusMods.com and click Mods > Get Vortex in the top navigation.
 
-![alt text](image-79.png)
+![alt text](images/moddingwiki/image-79.png)
 
 Click “Download the latest version now”.
 
-![alt text](image-80.png)
+![alt text](images/moddingwiki/image-80.png)
 
 In the file section, download the file at the top described as “One-click installer” for Vortex (Manual Download). This is the preferred and recommended way of installing Vortex.
 
-![alt text](image-81.png)
+![alt text](images/moddingwiki/image-81.png)
 
 Once the download is finished, open the *.exe file to run the installation. 
 
@@ -36,7 +36,7 @@ While Vortex will always install the files it needs in order to work to your C d
 
 To change the default download location which is “C:\Users\YourUsername\AppData\Roaming\Vortex\downloads” go to your Settings > Download:
 
-![alt text](image-82.png)
+![alt text](images/moddingwiki/image-82.png)
 
 You can specify any folder on your drive. Make sure to confirm your selection by clicking “Apply”.
 

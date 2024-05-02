@@ -28,12 +28,12 @@ You can read about the [ModConfig5.0 schema here](https://fomod-docs.readthedocs
 ### Getting the XML plugin
 Once you have installed VSCode, open the "Extensions" section by using the icon in the left navigation. Then enter "XML" in the search. The extension is simply called "XML". Click the install button to add it to the app. If prompted, you may need to restart VSCode. 
 
-![alt text](image-146.png)
+![alt text](images/moddingwiki/image-146.png)
 
 ### Open the ModuleConfig.xml file
 The ModuleConfig.xml file controls how installer options are presented to users who install the file. It should always be located inside a `fomod` folder inside the mod archive. Open this up in Visual Studio Code. You should now see that the `ModuleCofig.xml` tab is red, with a count of the errors next to it. Click the errors icon in the bottom left of the window to open the "Problems" panel.
 
-![alt text](image-147.png)
+![alt text](images/moddingwiki/image-147.png)
 
 VSCode will also hightlight the sections with problems using a red-squiggly underline, similar to how typing errors are displayed in word processors.
 

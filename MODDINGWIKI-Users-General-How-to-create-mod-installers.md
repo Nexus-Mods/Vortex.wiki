@@ -1,7 +1,7 @@
 ## What is a mod installer?
 When used with a mod manager like Vortex, a mod installer (within the Bethesda communities often referred to as “FOMOD” installer) essentially adds an installation menu to a given mod, allowing users to, for example, choose from different options (like a black or white version of an armour).
 
-![alt text](image-43.png)
+![alt text](images/moddingwiki/image-43.png)
 
 ## What are the benefits of mod installers?
 
@@ -54,20 +54,20 @@ If the game you are looking to mod is usually modded by having mods dropped into
 ## Mod Installer creation: Step-by-step
 Before we start, make sure that you have all the files for your mod together in one folder that you name after your mod and include any images (e.g. example images for various options) as well as a mod header image (the first image loaded in your mod installer).
 
-![alt text](image-44.png)
+![alt text](images/moddingwiki/image-44.png)
 
 Next, download and unpack FOMOD Creation Tool to a destination of your choice and start it up.
 
 At the bottom under “Workspace” click “Open” and select the folder containing all the files for your mod and answer “Yes” to the prompt asking whether you want to create a “fomod catalog”. 
  
 
-![alt text](image-45.png)
+![alt text](images/moddingwiki/image-45.png)
 
-![alt text](image-46.png)
+![alt text](images/moddingwiki/image-46.png)
 
 You can now fill in the mod information and select your Mod header image.
 
-![alt text](image-47.png)
+![alt text](images/moddingwiki/image-47.png)
 
 ###  Add an “Introduction” Step (Optional)
 Many mod installers will have an introductory start screen that merely displays an image and says what the mod/mod installer is about. In order to create such a screen:
@@ -80,7 +80,7 @@ Many mod installers will have an introductory start screen that merely displays 
 6. In the plugin description field, you can write up what the mod is about and what the installer will allow you to choose such as in the example.
 7. Select an image to display during this step for this option (we will simply be reusing the header image).
 
-![alt text](image-48.png)
+![alt text](images/moddingwiki/image-48.png)
 
 
 ###  Add a Step with multiple options
@@ -108,13 +108,13 @@ If you have added an introductory step, simply click “New step” in the botto
 
 We, therefore, want to select the folder “Black” as this will extract its contents (the respective “parts” folder with all the armour assets) when users pick the “Black” option. 
 
-![alt text](image-49.png)
+![alt text](images/moddingwiki/image-49.png)
 
 We also want the respective “parts” folders containing the armour assets to be installed in “Sekiro\mods” which is the game’s mod folder. Because the FOMOD creation tool has been written for Fallout, the default destination folder is referred to as “DATA\” within the tool (as this is the mod folder name for most Bethesda games) - however, the installer will always default to the respective game’s mod folder. For Sekiro that will be “Sekiro\mods”. As this is the exact location we want our “parts” folder to be installed to, we can simply leave the field for the destination folder blank.
 
 9. Repeat steps 5-8 for all of your options, selecting the respective images and source folders. In our example, we will be adding 3 options total: 
 
-![alt text](image-50.png)
+![alt text](images/moddingwiki/image-50.png)
 
 10. Once you have done that, go to “FOMOD > Save” in the top left corner. This will save your options to the info.xml and ModuleConfig.xml inside the newly created fomod folder.
 
@@ -128,10 +128,10 @@ Upload your archive to your mod page and enable the “Download with mod manager
 
 Users installing your mod with Vortex will now be greeted to a fancy new mod installation menu allowing them to simply pick the options they want without having to move folders manually: 
 
-![alt text](image-52.png)
+![alt text](images/moddingwiki/image-52.png)
 
-![alt text](image-53.png)
+![alt text](images/moddingwiki/image-53.png)
 
-![alt text](image-54.png)
+![alt text](images/moddingwiki/image-54.png)
 
 If you have any questions about how to create a mod installer for your mod, do not hesitate to contact one of our Community Managers Pickysaurus or BigBizkit.

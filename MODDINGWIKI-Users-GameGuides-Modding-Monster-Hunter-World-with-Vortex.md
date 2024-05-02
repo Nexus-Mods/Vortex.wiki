@@ -10,7 +10,7 @@ Other than that, you will need to quickly set up Vortex and download and install
 ## Getting Set Up
 To begin, open up Vortex and navigate to the games section. If you don’t already see Monster Hunter: World under the “Managed” tab, check the “Discovered” section. Use the “Manage” button on the game tile to add it to your managed games.
 
-![alt text](image-95.png)
+![alt text](images/moddingwiki/image-95.png)
 
 If you can’t see Monster Hunter: World, you can scan for it or define it manually.
 
@@ -18,11 +18,11 @@ If you can’t see Monster Hunter: World, you can scan for it or define it manua
 
 The first time you activate support for Monster Hunter: World, Vortex will inform you of an external requirement: Stracker's Loader. Simply click on the button that says "Go to Stracker's Loader mod page" to download the tool on its Nexus Mods mod page.
 
-![alt text](image-96.png)
+![alt text](images/moddingwiki/image-96.png)
 
 On the mod page, click the Vortex button to download Stracker's Loader via Vortex:
 
-![alt text](image-97.png)
+![alt text](images/moddingwiki/image-97.png)
 
 After the download is finished, you will see a notification in the top right corner prompting you to install Stracker's Loader. Click the "Install button" to proceed.
 

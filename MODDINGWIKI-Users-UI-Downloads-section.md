@@ -2,7 +2,7 @@
 
 The Downloads section is an important page of Vortex. It allows you to view, manage and filter your downloaded files. This section is extensible so different games may include more or less functionality. In this article, we will cover all the basic features and a few common game-specific options. 
 
-![alt text](image-57.png)
+![alt text](images/moddingwiki/image-57.png)
 
 This section can be broken down into several easy to use components, a brief summary of the labelled features has been included below.
 
@@ -16,7 +16,7 @@ This section can be broken down into several easy to use components, a brief sum
 
 The toolbar shown in the Downloads section contains some of the high-level controls used to manage your mods. It is possible for third-party developers to add additional toolbar items through [extensions](https://modding.wiki/vortex/extensions). 
 
-![alt text](image-58.png)
+![alt text](images/moddingwiki/image-58.png)
 
 -   **Power off when done:** A convenience feature that will shut down your PC once all pending downloads have been completed. Useful if you want to leave your PC overnight to download large mod files. 
 -   **Open Folder:** Opens your downloads folder so you can view the files directly. 
