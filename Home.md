@@ -8,6 +8,8 @@ Right now, we've migrated everything that was on `nexus-mods.github.io/vortex-ap
 
 This documentation hasn't been checked for quality and/or how up to date it is. Most will be fine although some will be outdated and also repeated. This documentation is at the bottom of the sidebar on the right. As we work our way through the pages and updated\deprecate them, they'll be reorganised into the top half of the sidebar.
 
-### Todo
+### Next Steps
 
-- Migrate any relevant pages from the last remaining knowledge base at [wiki.nexusmods.com](https://wiki.nexusmods.com/index.php/Category:Vortex).
+- Migrate any relevant pages from the last remaining knowledge base at [wiki.nexusmods.com](https://wiki.nexusmods.com/index.php/Category:Vortex)
+- Start working through the docs and rewrite\tweak where necessary
+- Fill in the gaps with new docs
