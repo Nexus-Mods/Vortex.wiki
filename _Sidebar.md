@@ -38,10 +38,13 @@
 
 ### Modding.wiki (Users)
 
-- [Frequently Asked Questions](MODDINGWIKI-Users-FAQ)
+<details>
+
+<summary>Expand</summary>
 
 #### General
 
+- [Frequently Asked Questions](MODDINGWIKI-Users-FAQ)
 - [Getting Started](MODDINGWIKI-Users-General-Getting-Started)
 - [Deployment Methods](MODDINGWIKI-Users-General-Deployment-Methods)
 - [Downloading from Nexus Mods](MODDINGWIKI-Users-General-Downloading-from-Nexus-Mods)
@@ -79,7 +82,13 @@
 - [Downgrading Extensions](MODDINGWIKI-Users-Troubleshooting-Downgrading-Extensions)
 - [Command Line Parameters](MODDINGWIKI-Users-Troubleshooting-Command-Line-Parameters)
 
+</details>
+
 ### Modding.wiki (Developers)
+
+<details>
+
+<summary>Expand</summary>
 
 #### General
 
@@ -107,7 +116,13 @@
 - [Additional Vortex documentation (GitHub)](https://github.com/Nexus-Mods/Vortex/wiki)
 - [Vortex repository (GitHub)](https://github.com/Nexus-Mods/Vortex)
 
+</details>
+
 ### Legacy
+
+<details>
+
+<summary>Expand</summary>
 
 #### General
 
@@ -154,3 +169,5 @@
 #### Other
 
 - [API Events](LEGACY-Other-API-Events)
+
+</details>
