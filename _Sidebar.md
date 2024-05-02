@@ -34,7 +34,7 @@
 ## Outdated Documentation
 
 > [!WARNING]
-> This documentation has not been checked and most probably out of date
+> The below documentation has not been checked for quality since migrating to GitHub Wiki and the information contained is potentially out of date and\or repeated.
 
 ### Modding.wiki (Users)
 
