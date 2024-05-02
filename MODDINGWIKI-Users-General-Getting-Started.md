@@ -38,7 +38,7 @@ Many of your installed games can be detected automatically by Vortex. This proce
 
 To see which games have been detected, head to the Games view from the navigation on the left of the app. Here you will find a full list of the games available in Vortex. Scroll down the list (or use the search) to find specific games. 
 
-![vortex-game-tile-states.jpg](/vortex/vortex-game-tile-states.jpg)
+![alt text](images/moddingwiki/image-148.png)
 
 Game tiles that display in colour (as shown on the right above) have been automatically detected. Clicking on these tiles will setup of the game for modding inside Vortex. 
 
