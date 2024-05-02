@@ -103,9 +103,9 @@
 
 #### Reference
 
-- [API events]()
-- [Icons]()
-- [Styles]()
+- [API events](MODDINGWIKI-Developers-Reference-API-events)
+- [Icons](MODDINGWIKI-Developers-Reference-Icons)
+- [Styles](MODDINGWIKI-Developers-Reference-Styles)
 
 #### Troubleshooting
 
