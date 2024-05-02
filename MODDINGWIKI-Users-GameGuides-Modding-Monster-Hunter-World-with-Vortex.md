@@ -2,7 +2,7 @@
 
 Before we get started, this guide assumes that you have installed Monster Hunter: World and Vortex at their default locations. You will also need to be logged in to your Nexus Mods account in Vortex. 
 
-Please see: [Getting Started with Vortex](/en/vortex/users/getting-started)
+Please see: [Getting Started with Vortex](MODDINGWIKI-Users-General-Getting-Started)
 
 Other than that, you will need to quickly set up Vortex and download and install Stracker's Loader. The following guide will walk you through all the necessary steps.
 
