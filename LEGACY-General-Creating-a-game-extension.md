@@ -343,7 +343,7 @@ The next question you might be asking is “What if a mod has several variants i
 
 ## Mod installers
 
-A useful feature for mod authors is the ability to pack different variants of the same mod into a single package. This can be done by creating a [Mod Installer](https://modding.wiki/en/vortex/users/How-to-create-mod-installers). Vortex is able to process mod installers natively, just be aware that the resulting files from the mod installer will be installed to the ~mods folder.
+A useful feature for mod authors is the ability to pack different variants of the same mod into a single package. This can be done by creating a [Mod Installer](https://github.com/Nexus-Mods/Vortex/wiki/MODDINGWIKI-Users-General-How-to-create-mod-installers). Vortex is able to process mod installers natively, just be aware that the resulting files from the mod installer will be installed to the ~mods folder.
 
 ## Publishing your extension
 
