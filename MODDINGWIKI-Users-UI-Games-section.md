@@ -57,6 +57,6 @@ You may have a version of the game we've not encountered before, please use the 
 
 ### I can't find my game in Vortex
 
-Vortex supports 150+ games, but this may not include the game you are modding. If you're interested in creating an extension for Vortex, please see [Creating a game extension](/en/vortex/developer/create-a-game-extension).
+Vortex supports 150+ games, but this may not include the game you are modding. If you're interested in creating an extension for Vortex, please see [Creating a game extension](MODDINGWIKI-Developers-General-Creating-a-game-extension).
 
 

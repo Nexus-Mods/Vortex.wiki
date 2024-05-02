@@ -27,7 +27,7 @@ In the window that appears click the "Log In On Website" button to open the auth
 
 ![alt text](images/moddingwiki/image-4.png)
 
-Sometimes Vortex will be unable to connect to the authorisation service and will present a fallback. If you are seeing error and you're not sure how to fix them, please see the [Troubleshooting Guide](/en/vortex/users/troubleshooting#login-issues).
+Sometimes Vortex will be unable to connect to the authorisation service and will present a fallback. If you are seeing error and you're not sure how to fix them, please see the [Common Solutions Megathread](https://forums.nexusmods.com/topic/12891273-common-solutions-megathread/).
 
 ## How to detect my games
 
@@ -50,8 +50,7 @@ If you have the game installed but Vortex couldn't find it, you can quickly add 
 
 Clicking on the tile will inform you that you need to set the game folder manually and open a file selector dialog. Simply navigate to the install folder for you game and choose "Select folder". Ensure that you are targetting the top level folder if the game executable can be found inside a subfolder. eg. if the game executable is found at `C:\Games\Steam\steamapps\common\Jedi Fallen Order\SwGame\Binaries\Win64\starwarsjedifallenorder.exe` you will need to point Vortex to `C:\Games\Steam\steamapps\common\Jedi Fallen Order\`.
 
-If you get an error when selecting the folder, it means there are files missing that Vortex expects to find. This may indicate you have selected the wrong folder or you need to start up the game at least once first. If you feel this error is incorrect, please [send feedback](/en/vortex/feedback) to our team, including your game installation path.  
-
+If you get an error when selecting the folder, it means there are files missing that Vortex expects to find. This may indicate you have selected the wrong folder or you need to start up the game at least once first. 
 
 ## Which games can I mod with Vortex? 
 
@@ -65,10 +64,3 @@ By default, Vortex will use a folder inside AppData on `C:\` to house all your m
 > Make sure you only ever move your download or staging folders inside the Vortex UI. Moving them externally can cause data loss.
 
 Head to your "Settings" (in the left navigation menu) and select the "Download". Update the "Download Folder" setting to your chosen path and click "Apply". If you already have mods downloaded, this can take several minutes to process. 
-
-## Helpful tutorials
-
-- [How Vortex works](/en/vortex/users/how-it-works)
-- [Games view](/en/vortex/users/ui/games)
-- [Settings view](/en/vortex/users/ui/settings)
-- [Tips and tricks](/en/vortex/users/tips)

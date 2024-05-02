@@ -1,7 +1,7 @@
 ## Requirements
 Before we get started, this guide assumes that you have installed The Witcher 3 and Vortex at their default locations. You will also need to be logged in to your Nexus Mods account in Vortex.
 
-Please see: [Getting Started with Vortex](/en/vortex/users/getting-started)
+Please see: [Getting Started with Vortex](MODDINGWIKI-Users-General-Getting-Started)
 
 ## Getting Set Up
 To begin, open up Vortex and navigate to the games section. Use the “Manage” button on the game tile to add it to your managed games.

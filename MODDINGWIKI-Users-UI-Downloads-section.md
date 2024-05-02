@@ -27,7 +27,7 @@ The downloads table shows a listing of file archives that have been added to Vor
 
 ## Columns and Filters
 
-This table is considerably simpler than the table used in the [Mods](/en/vortex/users/ui/mods) section, most of the columns are visible by default. The currently visible columns can be toggled by using the gear icon in the top-right corner of the table. Additional columns and filters can be added by third-party extensions. 
+This table is considerably simpler than the table used in the [Mods](MODDINGWIKI-Users-UI-Mods-section) section, most of the columns are visible by default. The currently visible columns can be toggled by using the gear icon in the top-right corner of the table. Additional columns and filters can be added by third-party extensions. 
 
 | Column | Description | Filter | States | Visible by Default |
 | --- | --- | --- | --- | --- |
@@ -71,7 +71,7 @@ The downloads table shows a listing of file archives that have been added to Vor
 
 ### Columns and Filters
 
-This table is considerably simpler than the table used in the [Mods](/en/vortex/users/ui/mods) section, most of the columns are visible by default. The currently visible columns can be toggled by using the gear icon in the top-right corner of the table. Additional columns and filters can be added by third-party extensions. 
+This table is considerably simpler than the table used in the [Mods](MODDINGWIKI-Users-UI-Mods-section) section, most of the columns are visible by default. The currently visible columns can be toggled by using the gear icon in the top-right corner of the table. Additional columns and filters can be added by third-party extensions. 
 
 | Column | Description | Filter | States | Visible by Default |
 | --- | --- | --- | --- | --- |

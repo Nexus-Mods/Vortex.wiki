@@ -4,14 +4,14 @@ With Vortex, unlike other mod managers, you do not need to manually change the l
 
 You can, however, control in what order individual or groups of plugins are loaded by either setting a dependency (i.e. declaring that one plugin needs to load after another) or by making use of groups to accomplish the same thing for several plugins at once.
 
-Please consult our knowledge base for an in-depth explanation for our reasoning to opt for automatic load order sorting [vortex-approach-to-load-order](/en/vortex/users/vortex-approach-to-load-order) over the traditional dragging and dropping of plugins.
+Please consult our knowledge base for an in-depth explanation for our reasoning to opt for automatic load order sorting [vortex-approach-to-load-order](MODDINGWIKI-Developers-General-Adding-a-load-order-page) over the traditional dragging and dropping of plugins.
 
  
 
 ## Why did you create Vortex instead of continuing Nexus Mod Manager (NMM)?
 The short answer is that the code for Nexus Mod Manager is based on games that are now over 10 years old (Oblivion and Fallout 3) and, after numerous revisions, has become untenable, especially considering that the scope and standards for functionality we want to provide and add in the future have evolved massively in the meantime.
 
-Please consult our knowledge base for [vortex-approach-to-load-order](/en/vortex/users/vortex-approach-to-load-order)a more thorough answer to this question.
+Please consult our knowledge base for [vortex-approach-to-load-order](MODDINGWIKI-Developers-General-Adding-a-load-order-page) a more thorough answer to this question.
  
 
 ## Do I need LOOT/I want to use LOOT for sorting/Is there a difference between LOOT sorting and Vortex sorting?

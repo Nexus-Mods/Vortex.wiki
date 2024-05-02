@@ -12,7 +12,7 @@ Some mod files may not have a "Vortex" or "Mod Manager Download" button, which m
 
 To install any file without a Vortex button, simply download the file manually and drop it into the "Dropzone" at the bottom of the mods tab or use the "Install from File" option on the mods toolbar. 
 
-It's also possible the game you are viewing mods for is not currently supported by Vortex. In this case, it's unlikely the mod will work even if installed manually. You can check which games are supported in the [Games section](/en/vortex/users/ui/games).
+It's also possible the game you are viewing mods for is not currently supported by Vortex. In this case, it's unlikely the mod will work even if installed manually. You can check which games are supported in the [Games section](MODDINGWIKI-Users-UI-Games-section).
 
 ### I have the option enabled in Vortex but downloads still go to the wrong app/don't start
 Vortex sets itself as the default app for NXM download links at an OS level, but some browsers add an additional layer to file associations provided by the browser itself. This is most commonly found in Mozilla browsers, such as Firefox. In these cases you should check your browser settings. Below is an example from the settings section of Waterfox.

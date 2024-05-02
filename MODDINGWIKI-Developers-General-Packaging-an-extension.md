@@ -22,7 +22,7 @@ There are different packaging rules depending on what type of extension you have
 
 ### Games
 
-For development help, please see [How to create a game extension](/en/vortex/developer/create-a-game-extension).
+For development help, please see [How to create a game extension](MODDINGWIKI-Developers-General-Creating-a-game-extension).
 
 Extensions (including game extensions) need to contain at least an `index.js` and an `info.json` file but we highly encourage the addition of a `gameart.jpg` image file too.
 
@@ -81,7 +81,7 @@ The ISO Language Tag will determine the language name as the user selects it and
 
 ### Themes
 
-For development help, please see [How to create a theme](/en/vortex/developer/creating-a-theme).
+For development help, please see [How to create a theme](MODDINGWIKI-Developers-General-Creating-a-theme).
 
 Themes should contain a single subdirectory containing your scss files. The name of that directory will be used in the dropdown where users choose the theme.
 

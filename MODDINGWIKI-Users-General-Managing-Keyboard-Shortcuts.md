@@ -2,15 +2,15 @@
 | --- | --- | --- |
 | F1  | Any | Opens the Vortex Help Centre. |
 | Ctrl + Shift + F | Any | Opens the page for sending feedback. |
-| Ctrl + Shift + E | Any game with a load order | Opens the [Plugins](plugins)/[Load Order](/vortex/users/ui/load-order) section. |
-| Ctrl + Shift + A | Any Gamebyro game | Opens the [Save Games](/vortex/users/ui/save-games) section. |
-| Ctrl + Shift + 1 | Any | Opens the [Dashboard](/vortex/users/ui/dashboard). |
-| Ctrl + Shift + X | Any | Opens the [Extensions](/vortex/users/ui/extensions) section. |
-| Ctrl + Shift + G | Any | Opens the [Games](/vortex/users/ui/games) section. |
-| Ctrl + Shift + M | Any | Opens the [Mods](/vortex/users/ui/mods) section. |
-| Ctrl + Shift + P | Any | Opens the [Profiles](/vortex/users/ui/profiles) section. |
-| Ctrl + Shift + D | Any | Opens the [Downloads](/vortex/users/ui/downloads) section. |
-| Ctrl + Shift + S | Any | Opens the [application settings](/vortex/users/ui/settings). |
+| Ctrl + Shift + E | Any game with a load order | Opens the Plugins/Load Order section. |
+| Ctrl + Shift + A | Any Gamebyro game | Opens the Save Games section. |
+| Ctrl + Shift + 1 | Any | Opens the Dashboard. |
+| Ctrl + Shift + X | Any | Opens the Extensions section. |
+| Ctrl + Shift + G | Any | Opens the [Games](MODDINGWIKI-Users-UI-Games-section) section. |
+| Ctrl + Shift + M | Any | Opens the [Mods](MODDINGWIKI-Users-UI-Mods-section) section. |
+| Ctrl + Shift + P | Any | Opens the Profiles section. |
+| Ctrl + Shift + D | Any | Opens the [Downloads](MODDINGWIKI-Users-UI-Downloads-section) section. |
+| Ctrl + Shift + S | Any | Opens the application settings. |
 | Delete | Mods/Downloads section | Removes selected table entry. |
 | Enter | Downloads section | Installs selected download. |
 | Spacebar | Mods/Downloads/Extensions/Save Games/Plugins section | Toggles the information sidebar for the selected item(s). |

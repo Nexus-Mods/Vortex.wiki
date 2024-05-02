@@ -133,7 +133,7 @@ Now we need to create the `findGame()` function mentioned earlier. This will be 
 Vortex features a utility function called the `GameStoreHelper` which can easily locate games installed with Steam, GOG, Epic, Origin, UPlay and the Windows Store.
 
 > [!NOTE]
-> For more information on how to find the Application IDs for the various game stores, see [Game Detection](/en/vortex/developer/game-detection).
+> For more information on how to find the Application IDs for the various game stores, see [Game Detection](MODDINGWIKI-Developers-General-Game-detection).
 
 
 Find our game with using a game identifier. In this example, we'll be searching for games matching our Steam APP ID and GOG App ID:
@@ -292,7 +292,7 @@ It is possible to repeat this section for additional mod installers, especially 
 The next question you might be asking is "What if a mod has several variants in the same download?". There is a solution to this, but it does require some cooperation from the mod authors in the community. We discuss Mod Installers in the next section.
 
 ## Mod installers
-A useful feature for mod authors is the ability to pack different variants of the same mod into a single package. This can be done by creating a [Mod Installer](/en/vortex/developer/mod-installers). Vortex is able to process mod installers natively, just be aware that the resulting files from the mod installer will be installed to the ~mods folder.
+A useful feature for mod authors is the ability to pack different variants of the same mod into a single package. This can be done by creating a [Mod Installer](MODDINGWIKI-Users-General-How-to-create-mod-installers). Vortex is able to process mod installers natively, just be aware that the resulting files from the mod installer will be installed to the ~mods folder.
 
 ## Publishing your extension
 Now you're ready to share your extension. Make sure you pack it up including all 3 files. If you are using GitHub, you can submit a Pull Request to request your support be added to the main Vortex build. Alternatively, you can contact our team via Nexus Mods, Discord or GitHub to request we add it to the build.

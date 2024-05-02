@@ -28,24 +28,24 @@ The toolbar shown in the Mods section contains some of the high-level controls u
 -   **Check for Updates:** Checks all your installed mods for updates.
     -   **Optimised (Default):** This update check is designed to use fewer web requests than the full option when checking mods from Nexus Mods.
     -   **Full:** This update check will request the full details of each mod to check for an update. Generally, this should only be used if the optimised check fails to find an update.
--   **Categories:** Opens the [Category Management](/vortex/users/ui/category-manager) dialogue.
--   **Mange Rules:** Opens the [Mod Rules](/vortex/users/ui/mod-rules) dialogue.
+-   **Categories:** Opens the Category Managementdialogue.
+-   **Mange Rules:** Opens the Mod Rules dialogue.
 -   **Deploy Mods:** Deploys all your enabled mods to the game mods folder to make them playable in the game.
 -   **Purge Mods:** Temporarily removes all the mods you have deployed, this is a non-destructure operation.
 -   **Reset to manifest:** If you have not yet deployed your changes this option resets the state of any mods that have been changed since the last successful deployment.
--   **History:** Opens the [History](/vortex/users/ui/history) dialogue filtered by mod actions.
+-   **History:** Opens the History dialogue filtered by mod actions.
 -   **Open…:** Provides convenient links to open the mod staging folder, game folder and more.
 -   **Tutorials:** This shows a list of video tutorials relevant to the Mods section.
 
 ### Game specific options
 
-Some toolbar options only appear when managing specific games. It is possible to add additional toolbar items through [extensions](/vortex/extensions). 
+Some toolbar options only appear when managing specific games. It is possible to add additional toolbar items through extensions. 
 
 | Option | Game(s) | Details |
 | --- | --- | --- |
-| Import from NMM | Fallout 4, Skyrim Special Edition and 26 others. | Opens the [Nexus Mod Manager import](/vortex/users/ui/nmm-import) wizard. |
-| Import from MO | Fallout 4, Skyrim Special Edition and 8 others. | Opens the [Mod Organizer import](/vortex/users/ui/mo-import) wizard. |
-| Configure FNIS | Skyrim, Skyrim Special Edition, Skyrim VR | Opens the [FNIS](/vortex/extensions/skyrim#FNIS) options. |
+| Import from NMM | Fallout 4, Skyrim Special Edition and 26 others. | Opens the Nexus Mod Manager import wizard. |
+| Import from MO | Fallout 4, Skyrim Special Edition and 8 others. | Opens the Mod Organizer import wizard. |
+| Configure FNIS | Skyrim, Skyrim Special Edition, Skyrim VR | Opens the FNIS options. |
 | SMAPI Log | Stardew Valley | Opens your latest SMAPI log with an option to share it. |
 
 ## Mods table

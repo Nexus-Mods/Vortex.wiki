@@ -32,7 +32,7 @@ This is where it gets interesting. Every extension has to have a file named "ind
 
 This function is passed a single parameter "context" which we will look at in more detail below. Context defines a bunch of functions that you can use to interact with the main application (Vortex). In this case all it does is register an action which will appear as a button (labeled "Greet" and with an eye icon "show") in the top-right menu. When clicked it opens an alert dialog Greeting the user. Nice.
 
-If you prefer, you can write your extension in any programming language that gets translated to JavaScript, most of ours are written in TypeScript. These require a bit more setup but there is documentation and samples to help you with that: [Project Management](https://nexus-mods.github.io/vortex-api/2020/09/05/Project-Management.html)
+If you prefer, you can write your extension in any programming language that gets translated to JavaScript, most of ours are written in TypeScript. These require a bit more setup but there is documentation and samples to help you with that: [Project Management](LEGACY-General-Project-management)
 
 ## Installation
 To install an extension, simply create a directory with arbitrary name in `C:\Users\<your windowsuser name>\AppData\Roaming\vortex\plugins` and place those two files there.
@@ -41,7 +41,6 @@ To install an extension, simply create a directory with arbitrary name in `C:\Us
 The init function will be called twice _while_ Vortex starts up. This is because the work Vortex does is split up into two system processes and your extensions may affect both. Usually you do not have to care about this, just don't try to be smart with the init function. The only thing you should be doing is register your functionality with vortex. If you do any processing, it may be done twice. If you try to interact with Vortex (apart from registering stuff) it may not be fully initialized at that time.
 
 ## The _context_ object
-Reference: [IExtensionContext](https://nexus-mods.github.io/vortex-api/api/interfaces/types.iextensioncontext.html)
  
 The context object is your window into Vortex and you will be using it a lot. During the init call however it is a bit magical and you should know about this: When you call a function on context during the init function that call is deferred until later, it has no immediate effect. It doesn't even fail if the function you call doesn't exist. Also you can _add_ arbitrary functions to context, which allows other extensions to augment yours (We will have an example in a later tutorial).
 
@@ -75,10 +74,9 @@ context.once(() => alert('Yay, started successfully'))
 This function is called once Vortex is fully started and only if your extension becomes active. At this point all state is loaded and loaded extensions have registered their functionality, but there is no promise for the order in which _once_ functions get called. ("once" is called on the renderer process which is where you should be doing almost everything. If you're absolutely certain you need your code to run on the main process, use _onceMain_ instead)
 
 ### api
-Reference: [IExtensionApi](https://nexus-mods.github.io/vortex-api/api/interfaces/types.iextensionapi.html)
 
 This object contains functions you can use to get or change data in vortex and to connect with other parts of it (including extensions). You will probably be using this _a lot_ and it's the part of _context_ you care about after the init call. It's safe to pass api around as a function parameter, save a reference, bind it to a function, ...
  
 ## Further reading:
-We suggest reading about [Packaging Extensions](https://nexus-mods.github.io/vortex-api/2020/09/01/Packaging-extensions.html) or [Project Management](https://nexus-mods.github.io/vortex-api/2020/09/05/Project-Management.html) next.
+We suggest reading about [Packaging Extensions](MODDINGWIKI-Developers-General-Packaging-an-extension) or [Project Management](LEGACY-General-Project-management) next.
 

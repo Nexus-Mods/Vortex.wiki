@@ -35,7 +35,7 @@ context.registerMainPage('savegame', 'Saves', SaveList, {
 registerMainPage(icon: string, title: string, element: React.ComponentType<any>, options: IMainPageOptions)
 ```
 | --- | --- | --- |
-| **icon** | `string` | Icon to display in the side menu. Choose from [this list](/vortex/developer/icons)
+| **icon** | `string` | Icon to display in the side menu. Choose from [this list](MODDINGWIKI-Developers-Reference-Icons)
 | **title** | `string` | Text to display in the side menu
 | **element** | `React.ComponentType<any>` | Everything necessary to render this page. Normally in a seperate class as the pages can get quite complicated with custom code and this helps to seperate everything that is involved in this page
 | **options** | `IMadePageOptions` | Options for how this page is displayed

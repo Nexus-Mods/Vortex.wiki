@@ -220,7 +220,7 @@ The ID required for Vortex to detect this game is `VersusEvil.PillarsofEternity2
 ### Getting the ID from the registry
 
 [!NOTE]
-> Much of this section is taken from the research by the Wryebash team found [here](https://github.com/wrye-bash/wrye-bash/wiki/%5Bdev%5D-Microsoft-Store-Games![gamepass_package_full_name.png](/vortex/gamepass_package_full_name.png)).
+> Much of this section is taken from the research by the Wryebash team found [here](https://github.com/wrye-bash/wrye-bash/wiki/)
 
 An alternative way to find the game ID is to use a tool like the Windows Registry Editor to dive into the registry keys for the Xbox app. Each game is considered a "package" as far as this data structure is concerned, so we'll be using that term to refer to a game in this section. 
 
