@@ -40,10 +40,6 @@
 
 ### Modding.wiki (Users)
 
-<details>
-
-<summary>Click to Expand\Collapse</summary>
-
 #### General
 
 - [Frequently Asked Questions](MODDINGWIKI-Users-FAQ)
@@ -84,13 +80,7 @@
 - [Downgrading Extensions](MODDINGWIKI-Users-Troubleshooting-Downgrading-Extensions)
 - [Command Line Parameters](MODDINGWIKI-Users-Troubleshooting-Command-Line-Parameters)
 
-</details>
-
 ### Modding.wiki (Developers)
-
-<details>
-
-<summary>Click to Expand\Collapse</summary>
 
 #### General
 
@@ -118,13 +108,7 @@
 - [Additional Vortex documentation (GitHub)](https://github.com/Nexus-Mods/Vortex/wiki)
 - [Vortex repository (GitHub)](https://github.com/Nexus-Mods/Vortex)
 
-</details>
-
 ### Legacy
-
-<details>
-
-<summary>Click to Expand\Collapse</summary>
 
 #### General
 
@@ -171,5 +155,3 @@
 #### Other
 
 - [API Events](LEGACY-Other-API-Events)
-
-</details>
