@@ -83,29 +83,29 @@
 
 #### General
 
-- Getting Started
-- Creating a game extension (JavaScript)
-- Creating a theme
-- Game detection
-- Adding a main page
-- Adding a load order page
-- Building UI with Vortex and React
-- Packaging an extension
+- [Introduction to Vortex extensions](MODDINGWIKI-Developers-General-Introduction-to-Vortex-extensions)
+- [Creating a game extension (JavaScript)](MODDINGWIKI-Developers-General-Creating-a-game-extension)
+- [Creating a theme](MODDINGWIKI-Developers-General-Creating-a-theme)
+- [Game detection](MODDINGWIKI-Developers-General-Game-detection)
+- [Adding a main page](MODDINGWIKI-Developers-General-Adding-a-main-page)
+- [Adding a load order page](MODDINGWIKI-Developers-General-Adding-a-load-order-page)
+- [Building UI with Vortex and React](MODDINGWIKI-Developers-General-Building-UI-with-Vortex-and-React)
+- [Packaging an extension](MODDINGWIKI-Developers-General-Packaging-an-extension)
 
 #### Reference
 
-- API events
-- Icons
-- Styles
+- [API events]()
+- [Icons]()
+- [Styles]()
 
 #### Troubleshooting
 
-- Repairing an invalid FOMOD installer
+- [Repairing an invalid FOMOD installer]
 
 #### Other links
 
-- Additional Vortex documentation (GitHub)
-- Vortex repository (GitHub)
+- [Additional Vortex documentation (GitHub)](https://github.com/Nexus-Mods/Vortex/wiki)
+- [Vortex repository (GitHub)](https://github.com/Nexus-Mods/Vortex)
 
 ### Legacy
 
