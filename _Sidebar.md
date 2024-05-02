@@ -40,7 +40,7 @@
 
 <details>
 
-<summary>Expand</summary>
+<summary>Click to Expand\Collapse</summary>
 
 #### General
 
@@ -88,7 +88,7 @@
 
 <details>
 
-<summary>Expand</summary>
+<summary>Click to Expand\Collapse</summary>
 
 #### General
 
@@ -122,7 +122,7 @@
 
 <details>
 
-<summary>Expand</summary>
+<summary>Click to Expand\Collapse</summary>
 
 #### General
 
