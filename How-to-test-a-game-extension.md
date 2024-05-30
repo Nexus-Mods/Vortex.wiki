@@ -40,7 +40,7 @@ The top 3 packaging issues we see are:
 
 - Single nested folder as root (all files inside of a single folder in the archive)
 - Incorrect version (not being semantic)
-- Incorrect gameart (wrong size, contaiing text)
+- Incorrect gameart (wrong size, containing text)
 
 Please read [How to package a game extension](How-to-package-a-game-extension) for everything you need to know to fix these issues.
 
