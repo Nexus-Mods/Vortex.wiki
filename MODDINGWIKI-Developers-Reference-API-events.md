@@ -9,6 +9,15 @@ context.api.events.on('eventName', callback);
 
 context.api.onAsync('eventName', callback);
 ```
+You need to put the response events inside a `context.once` in the main :
+```js
+function main(context) {
+    context.once(() => {
+        context.api.events.on('eventName', callback);
+        context.api.onAsync('eventName', callback);
+    }
+}
+```
 
 To emit an event (or command) yourself use the following:
 ```js
@@ -20,21 +29,6 @@ context.api.emitAndAwait('eventName', callback);
 Notice that the asynchronous version is called from the API object directly, rather than from the events property. 
 
 ## Events
-### Mods Enabled
-
-Emitted by Vortex when one or more mods are enabled.
-
-| | |
-| -- | -- |
-| **Name** | mods-enabled
-| **Parameters** |`(mods: string[], enabled: boolean, gameId: string)`
-Example 
-```js
-context.api.events.on('mods-enabled', 
-    (mods, enabled, gameId) => console.log(`${mods.count} mods ${enabled ? 'enabled' : 'disabled'} in ${gameId}`) 
-);
-```
-
 
 ### Game Mode Activated
 
@@ -53,7 +47,7 @@ context.api.events.on('gamemode-activated',
 
 ### Startup
 
-Emitted by Vortex when the application first starts (after the extensions are loaded by before the UI is displayed).
+Emitted by Vortex when the application first starts (after the extensions are loaded but before the UI is displayed).
 | | |
 | -- | -- |
 | **Name** | startup
@@ -95,6 +89,34 @@ context.api.onAsync('did-deploy',
 );
 
 context.api.emitAndAwait('did-deploy', profileId, thisDeployment);
+```
+
+### Will Purge
+
+Emitted by Vortex before purging deployed mods.
+| | |
+| -- | -- |
+| **Name** | will-purge
+| **Parameters** | `(profileId: string, deployment: IDeployment)`
+
+Example 
+```js
+context.api.events.on('will-purge', (profileId, deployment) => console.log(`Preparing to purge on profile ${profileId}`) 
+);
+```
+
+### Did Purge
+
+Emitted by Vortex after purging deployed mods.
+| | |
+| -- | -- |
+| **Name** | did-purge
+| **Parameters** | `(profileId: string)`
+
+Example 
+```js
+context.api.events.on('did-purge', (profileId) => console.log(`Finished purge on profile ${profileId}`) 
+);
 ```
 
 ### Profile Will Change
@@ -192,6 +214,21 @@ context.api.onAsync('added-files',
 );
 ```
 
+### Mods Enabled
+
+Emitted by Vortex when one or more mods are enabled.
+
+| | |
+| -- | -- |
+| **Name** | mods-enabled
+| **Parameters** |`(mods: string[], enabled: boolean, gameId: string)`
+Example 
+```js
+context.api.events.on('mods-enabled', 
+    (mods, enabled, gameId) => console.log(`${mods.count} mods ${enabled ? 'enabled' : 'disabled'} in ${gameId}`) 
+);
+```
+
 ### Mod Enabled
 
 Emitted by Vortex when a mod is toggled from disabled to enabled.
@@ -234,31 +271,90 @@ context.api.events.on('mod-content-changed', (profileId, modId) => console.log(`
 );
 ```
 
-### Will Purge
+### Will Install Mod
 
-Emitted by Vortex before purging deployed mods.
+Emitted by Vortex before installing a mod
 | | |
 | -- | -- |
-| **Name** | will-purge
-| **Parameters** | `(profileId: string, deployment: IDeployment)`
+| **Name** | will-install-mod
+| **Parameters** | `(gameId: string,archiveId :string, modId: string,fullinfo :array)`
 
 Example 
 ```js
-context.api.events.on('will-purge', (profileId, deployment) => console.log(`Preparing to purge on profile ${profileId}`) 
+context.api.events.on('will-install-mod', (gameId, archiveId, modId, fullinfo) => console.log(`Mod ${modId} made by ${fullinfo.download.modInfo.meta.details.author} for ${gameId} has the archiveId ${archiveId} `) 
 );
 ```
 
-### Did Purge
+### Did Install Mod
 
-Emitted by Vortex after purging deployed mods.
+Emitted by Vortex after installing a mod
 | | |
 | -- | -- |
-| **Name** | did-purge
-| **Parameters** | `(profileId: string)`
+| **Name** | did-install-mod
+| **Parameters** | `(gameId: string,archiveId :string, modId: string,fullinfo :array)`
 
 Example 
 ```js
-context.api.events.on('did-purge', (profileId) => console.log(`Finished purge on profile ${profileId}`) 
+context.api.events.on('did-install-mod', (gameId, archiveId, modId, fullinfo) => console.log(`Mod ${modId} made by ${fullinfo.download.modInfo.meta.details.author} for ${gameId} has the archiveId ${archiveId} `)
+);
+```
+
+### Will Remove Mods
+
+Emitted by Vortex before uninstalling mod, even 1
+| | |
+| -- | -- |
+| **Name** | will-remove-mods
+| **Parameters** | `(gameId: string, modIds: string[],removeOpts :IRemoveModOptions)`
+
+Example 
+```js
+context.api.events.on('will-remove-mods', (gameId, modIds, removeOpts) => (modIds.forEach((modId, index)=>
+        console.log(`Mod ${modId} for ${gameId} was removed and ${removeOpts.willBeReplaced ? "will":"won't"} be replaced `)
+    ))
+);
+```
+
+### Did Remove Mods
+
+Emitted by Vortex after uninstalling mod, even 1
+| | |
+| -- | -- |
+| **Name** | did-remove-mods
+| **Parameters** | `(gameId: string, modIds: string[],removeOpts :IRemoveModOptions)`
+
+Example 
+```js
+context.api.events.on('did-remove-mods', (gameId, modIds, removeOpts) => (modIds.forEach((modId, index)=>
+        console.log(`Mod ${modId} for ${gameId} was removed and ${removeOpts.willBeReplaced ? "was":"wasn't"} replaced`)
+);
+```
+
+### Will Remove Mod
+
+Emitted by Vortex before uninstalling a mod
+| | |
+| -- | -- |
+| **Name** | will-remove-mod
+| **Parameters** | `(gameId: string, modId: string,removeOpts :IRemoveModOptions)`
+
+Example 
+```js
+context.api.events.on('will-remove-mod', (gameId, modId, removeOpts) => console.log(`Mod ${modId} for ${gameId} will be removed and ${removeOpts.willBeReplaced ? "will":"won't"} be replaced `) 
+);
+```
+
+### Did Remove Mod
+
+Emitted by Vortex after uninstalling a mod
+| | |
+| -- | -- |
+| **Name** | did-remove-mod
+| **Parameters** | `(gameId: string, modId: string,removeOpts :IRemoveModOptions)`
+
+Example 
+```js
+context.api.events.on('did-remove-mod', (gameId, modId, removeOpts) => console.log(`Mod ${modId} for ${gameId} is removed and ${removeOpts.willBeReplaced ? "was":"wasn't"} replaced `) 
 );
 ```
 
