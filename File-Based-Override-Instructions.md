@@ -1,5 +1,3 @@
-## File-Based Override Instructions
-
 As of Vortex 1.14.0, mod authors can control how Vortex installs their mods by adding a `vortex_override_instructions.json` file to the root folder of their mod.
 
 This feature has been developed primarily to ensure a mod is installed correctly even if the Vortex game extension is outdated or flawed (incorrect mod type assignment, incorrect file destination, etc).
