@@ -129,6 +129,7 @@
 - [Game detection](LEGACY-Tutorial-Game-detection)
 - [FBLO API Non file based games](LEGACY-Tutorial-FBLO-API-Non-file-based-games)
 - [BepInEx Extensions Usage](LEGACY-Tutorial-BepInEx-Extensions-Usage)
+- [File Based Override Instructions](File-Based-Override-Instructions)
 - [File Based Load Order API](LEGACY-Tutorial-File-Based-Load-Order-API)
 - [QuickBMS](LEGACY-Tutorial-QuickBMS)
 
