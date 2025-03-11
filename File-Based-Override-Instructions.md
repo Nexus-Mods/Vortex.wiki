@@ -10,6 +10,8 @@ For more information regarding the different instruction types and overall struc
 
 Please Note, at the time of writing this article - `generatefile`, `unsupported`, `error` instruction types can be potentially used maliciously and are therefore disregarded when detected.
 
+Additionally - override instructions are not applied when installing a mod through a collection!
+
 ### Usage Examples:
 #### Changing Mod Type
 Consider a use case where a game extension assigns the wrong mod type to a certain mod, causing it to deploy its files in an incorrect location.
