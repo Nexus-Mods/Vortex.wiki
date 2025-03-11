@@ -71,3 +71,5 @@ As this is an array of IInstruction objects, you can add/remove entries as neede
   "value": "dinput"
 }]
 ```
+
+Using an online JSON Lint tool is highly advisable when generating these instructions.
