@@ -18,7 +18,7 @@ Adding the override file to the root of the mod with the below JSON data will le
 
 `[{ "type": "setmodtype", "value": "dinput" }]`
 
-dinput is the mod type id for engine injectors and is available to all game extensions. It will always deploy to the game's root folder.
+`dinput` is the mod type id for engine injectors and is available to all game extensions. It will always deploy to the game's root folder.
 
 Vortex will first check if the mod type id is supported for the active game before assigning it.
 
