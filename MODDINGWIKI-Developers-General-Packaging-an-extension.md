@@ -109,6 +109,8 @@ We verify extensions so that we can maintain the level of quality that are users
 
 Everything you need to pass is covered above and check the rest of the wiki for support regarding the actual creation of extensions.
 
+Once your extension is ready for review, please submit a [review request](https://github.com/Nexus-Mods/Vortex/issues/new?assignees=&labels=extension+%3Agear%3A&projects=&template=review-extension.yaml&title=Review%3A+Game+Name)
+
 This is a list of what we will be checking for all extensions (and updates):
 - **Is it named correctly? (see above)**
 - **Is it packaged correctly? (see above)**
