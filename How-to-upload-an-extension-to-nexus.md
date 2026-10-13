@@ -1,11 +1,17 @@
-Go to the [Modding Tools](https://www.nexusmods.com/site) section of Nexus Mods and click Upload. 
+1. Click **Upload** at the top right of any page on [Nexus Mods](https://www.nexusmods.com).
 
-![alt text](images/image-1.png)
+   ![Click Upload at the top right of the page](images/image-11.png)
 
-Make sure the correct category is select under Mod category
+2. Choose **Upload mod**.
 
-![alt text](images/image-3.png)
+   ![Choose Upload mod](images/image-12.png)
 
-![alt text](images/image-2.png)
+3. Fill in the mod name and short description, then set **Game** to **Modding Tools**.
 
-Fill in rest of form.
+   ![Set Game to Modding Tools](images/image-13.png)
+
+4. Set **Category** to **Vortex Extensions**. It's at the top of the list under Popular.
+
+   ![Set Category to Vortex Extensions](images/image-10.png)
+
+5. Click **Create draft**, then fill in the rest of your mod page and upload your archive as the single file under "Main Files".

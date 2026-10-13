@@ -4,7 +4,7 @@ The easiest way for users to find and install extensions is through Vortex's bui
 
 - Be packaged correctly (see below), including a valid `gameId` in `info.json`
 - Follow [Semantic Versioning](https://semver.org/), with the `info.json` version exactly matching the version you set when uploading to Nexus Mods
-- Be uploaded to [Nexus Mods](https://www.nexusmods.com/site) in the Vortex > Extensions category, with a single file under "Main Files"
+- Be uploaded to [Nexus Mods](https://www.nexusmods.com/site) in the Modding Tools > Vortex Extensions category, with a single file under "Main Files"
 
 Once it's uploaded, Vortex picks it up within 2 hours, as long as it's the only extension for that game or the most endorsed one. You don't need to raise a GitHub issue or wait for a review first.
 
