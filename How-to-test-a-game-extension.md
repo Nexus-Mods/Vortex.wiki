@@ -8,7 +8,7 @@ A game extension is never going to support 100% of mods due to the various mod t
 
 We recommend taking the most popular mods for the game on Nexus Mods (not including reshades or executable installers) and just making sure they work. Not all types of mods will necessarily work but if only a small percentage of the most popular mods work, that isn't good for the users of Nexus and generally causes more complaints and support issues.
 
-If that's the case, come talk to us in Discord (#vortex-dev is ideal for extension chat) and we can help point in the right direction when it comes to code snippets or how to tackle the problem.
+If that's the case, come talk to us in Discord (#vortex-support is ideal for extension chat) and we can help point in the right direction when it comes to code snippets or how to tackle the problem.
 
 ### A clean game install
 
@@ -30,9 +30,9 @@ My extension is within an archive called `game-name-0.1.0.zip` and I send that t
 
 Start Vortex and it will load the extension the same as if it was downloaded.
 
-## Common review failures 
+## Common problems
 
-These are common problems that we come across during game extension review that will cause them to fail
+These are the most common problems we find when we review extensions. Any of them can stop an extension working for users.
 
 ### Incorrect Packaging
 
